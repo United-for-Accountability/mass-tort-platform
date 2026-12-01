@@ -33,6 +33,7 @@ Use the full index for richer route and content guidance.
 - https://www.unitedforaccountability.org/cases/institutional-abuse
 - https://www.unitedforaccountability.org/cases/constitutional
 - https://www.unitedforaccountability.org/cases/federal-privatization-public-authority
+- https://www.unitedforaccountability.org/cases/international-accountability-constitutional-rights
 
 ## Declaration and signing pages
 - https://www.unitedforaccountability.org/cases/peoples-last-resort/declaration

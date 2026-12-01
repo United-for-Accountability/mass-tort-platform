@@ -116,6 +116,11 @@ export default function Cases() {
             href="/cases/territorial-equal-protection"
             description="A pre-litigation constitutional and statutory investigation into territorial classifications, fundamental rights, and equal access to federal programs. Examines Puerto Rico and every U.S. territory regardless of acquisition date. No complaint has been filed."
           />
+          <CaseCard
+            title="International War Crimes Accountability, Constitutional Rights and Human Sovereignty"
+            href="/cases/international-accountability-constitutional-rights"
+            description="An independent legal research project on U.S. laws that limit international war crimes accountability, historical cooperation with international courts, and Ninth Amendment and sovereignty questions. Research only: no lawsuit has been filed or authorized."
+          />
         </div>
       </main>
 
