@@ -10,7 +10,7 @@ What federal criminal law currently allows the United States to prosecute genoci
 
 The United States can prosecute war crimes (§ 2441), genocide (§ 1091), torture abroad (§ 2340A) and child-soldier recruitment (§ 2442). Since 2023 it can do so against anyone present in the United States, regardless of nationality. The main limits:
 
-- prosecution requires certification by a non-delegable senior DOJ official, which is not judicially reviewable;
+- **§ 2441 (war crimes) prosecutions** require certification by a non-delegable senior DOJ official, which is not judicially reviewable. Genocide, torture and child-soldier charges carry no statutory certification requirement, but the Justice Manual (§ 9-2.139) requires U.S. Attorneys to notify HRSP;
 - there is no federal crime of crimes against humanity or aggression;
 - command responsibility is not codified;
 - some war-crimes categories still have limitation periods;
@@ -56,7 +56,7 @@ Before December 2023, no one had ever been charged under § 2441 (SRC-032).
 | U.S. service members | § 2441(b)(2)(A); UCMJ | Also court-martial jurisdiction |
 | U.S. civilian officials | § 2441(b)(2)(A) (U.S. nationals) | Subject to CB-02 for a President; CB-03 for legislative acts |
 | U.S. contractors | § 2441(b)(2)(A); MEJA (FSB-27) | — |
-| Foreign nationals present in the U.S. | § 2441(b)(2)(B); § 1091(e)(2)(D); § 2340A(b)(2) | Requires AG or DAG certification under (f)(2) |
+| Foreign nationals present in the U.S. | § 2441(b)(2)(B); § 1091(e)(2)(D); § 2340A(b)(2) | **§ 2441 charges only:** AG or DAG certification under § 2441(f)(2). Genocide (§ 1091) and torture (§ 2340A) charges have no statutory certification requirement; Justice Manual HRSP notice applies. |
 | Foreign nationals abroad who harmed U.S. nationals | § 2441(b)(2)(A) | E.g., the 2023 Russian-soldier indictment (SRC-032) |
 | Corporations | § 2441 refers to "whoever" (R). Corporate criminal liability through agents is generally available under federal law (*New York Central & Hudson River R.R. v. United States*, 212 U.S. 481 (1909), R). | Untested for § 2441 |
 

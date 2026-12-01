@@ -50,7 +50,7 @@
   "pathways": [
     {"id": "LP-01", "doc": "19", "title": "Credible allegation intake (non-public, counsel-supervised) to evidence assessment", "availability": "existing-law"},
     {"id": "LP-02", "doc": "19", "title": "Referral of evidence to DOJ HRSP / FBI / HSI for domestic investigation", "availability": "existing-law"},
-    {"id": "LP-03", "doc": "19", "title": "Domestic prosecution under §§ 2441, 1091, 2340A, 2442 subject to certification", "availability": "existing-law"},
+    {"id": "LP-03", "doc": "19", "title": "Domestic prosecution under §§ 2441, 1091, 2340A, 2442 (§ 2441 charges subject to DOJ certification)", "availability": "existing-law"},
     {"id": "LP-04", "doc": "19", "title": "Domestic prosecution of related fraud, immigration and obstruction offenses", "availability": "existing-law"},
     {"id": "LP-05", "doc": "19", "title": "Immigration removal or denaturalization of non-citizen perpetrators", "availability": "existing-law"},
     {"id": "LP-06", "doc": "19", "title": "Extradition to a foreign national court under a treaty", "availability": "existing-law"},

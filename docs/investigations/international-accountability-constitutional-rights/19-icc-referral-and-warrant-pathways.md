@@ -30,7 +30,7 @@ Rome Statute provisions are summarized from the treaty text (SRC-044, R). Check 
 | 2. Lawful domestic investigation | DOJ, FBI or HSI investigation | Yes | LP-02 | Government only | Fourth and Fifth Amendments |
 | 3. Evidence preservation | Records Acts; holds; open-source archiving | Yes | LP-15; [18](18-records-and-evidence-preservation.md) | Government; private parties for public material | Chain of custody |
 | 4. Independent DOJ review | HRSP review; special counsel if conflicted | Yes (regulatory) | CB-08 | DOJ | Recusal rules |
-| 5. Domestic prosecution | §§ 2441, 1091, 2340A, 2442 | Yes | LP-03; FSB-20 certification | DOJ; grand jury; Article III court | Full trial rights |
+| 5. Domestic prosecution | §§ 2441, 1091, 2340A, 2442 | Yes | LP-03; FSB-20 certification (§ 2441 charges only) | DOJ; grand jury; Article III court | Full trial rights |
 | 6. International evidence sharing | To foreign states via MLAT; to the ICC only under § 7433 or § 7430 | Partly | LP-07, LP-08; FSB-08, FSB-11 | Executive | § 7433(c) notice; § 7430(b) notice |
 | 7. Submission to the ICC Prosecutor | Article 15 communication | Legally possible for private persons, but EO 14203 sanctions now restrict dealings with the ICC, **and this is not authorized for UFA** | LP-09; FSB-43 | Private persons (with sanctions advice); states | Counsel and OFAC review required |
 | 8. Application for arrest warrant | By the ICC Prosecutor only | Not a U.S. action | Rome Statute art. 58 | ICC Prosecutor | — |

@@ -36,7 +36,7 @@ U.S. treaty-status entries are **R** (recalled) and must be confirmed against th
 
 | Pathway | Legal basis | Available now? |
 | --- | --- | --- |
-| Domestic prosecution | §§ 2441, 1091, 2340A, 2442 | Yes, subject to certification (FSB-20) |
+| Domestic prosecution | §§ 2441, 1091, 2340A, 2442 | Yes. § 2441 charges require DOJ certification (FSB-20). §§ 1091, 2340A and 2442 have no statutory certification requirement, though the Justice Manual requires HRSP notice. |
 | Limited ICC cooperation | § 7433 (foreign nationals; Ukraine); § 7430 (case-by-case) | Narrowly |
 | Expanded statutory ICC cooperation | New statute amending §§ 7423, 7425 | Requires legislation (LR-05, LR-06) |
 | Tribunal-specific agreements | ICTY and ICTR model; Pub. L. 104-106 § 1342 | Requires a statute per tribunal (LP-10) |
