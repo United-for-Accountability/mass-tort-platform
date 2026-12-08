@@ -107,3 +107,27 @@ Assess independent review of claimed legal authority; transparent written notice
 - [ ] Establish secure evidence custody and review applicable filing and privacy obligations.
 
 Initial citations are research leads. Selected authorities were checked against publicly available opinions on December 8, 2026; the remaining citations, full procedural histories, statutory effective dates and subsequent treatment require verification. This is not a complete citator review or an opinion of counsel. All factual allegations and novel theories require verification. UFA's investigation is institutionally independent of political campaigns. No litigation has commenced, and no particular claimant or defendant has been identified.
+
+
+## 9. Household affordability, foreclosure and human well-being — evidence workstream (December 8, 2026)
+
+| Source | Evidence or research use | Verification and limitations |
+| --- | --- | --- |
+| [Census 2024 ACS analysis](https://www.census.gov/library/stories/2025/09/condo-hoa-fees.html) | 21.6 million owner households paid HOA or condominium fees; median $135/month; about 3 million paid above $500/month; median $184 for payers without mortgages. | Published September 2025; search excerpts consulted. Combined HOA and condo measure. Dated baseline, not current-year estimates. |
+| [ACS 2025 fee table B25143](https://data.census.gov/table/ACSDT1Y2025.B25143) and [ACS methodology](https://www.census.gov/programs-surveys/acs/technical-documentation/user-notes/2025-07.html) | Update baseline and analyze geography and mortgage status. | Table identified; numerical estimates and margins of error not extracted. |
+| [Department of Labor minimum wage FAQ](https://www.dol.gov/agencies/whd/minimum-wage/faq) | Federal floor of $7.25 for covered nonexempt workers since July 24, 2009. | Search excerpt consulted; higher applicable state/local rates and exceptions must be accounted for. |
+| [BEA economic well-being measures](https://apps.bea.gov/well-being/) | GDP measures production, not well-being; distributional and household measures add context. | Search excerpt consulted. Do not claim wages, housing costs or poverty are unmeasured across all government statistics. |
+| [Colorado Sun, August 2023](https://coloradosun.com/2023/08/14/hoa-foreclosed-homes-auction-equity/) and [July 2024 follow-up](https://coloradosun.com/2024/07/08/colorado-hoa-foreclosure-new-laws/) | Reported approximately 3,000 judicial HOA foreclosure filings from 2018 through June 2023, more than 250 resulting in auction sales. | Secondary reporting excerpts consulted; full articles could not be opened in this session. Obtain court records and methodology. Not a national foreclosure or homelessness rate. |
+| [Colorado Sun, April 2024](https://coloradosun.com/2024/04/15/colorado-hoa-law-changes-foreclosures/) | Reported 2021 Aurora sale for $5,000 against association balance of $4,889.31. | Search excerpt only; obtain judgment, lien priority, sale distribution, property valuation, redemption and subsequent housing outcome before reliance. |
+| [Colorado HB25-1043, enacted](https://leg.colorado.gov/bills/HB25-1043) | Notice, owner-initiated motion to stay auction for market sale, escrow of proceeds and reporting changes; effective October 1, 2025. | Official enacted-bill summary read. Evaluate post-reform data; consult full statutory text for case-specific reliance. |
+| [California Civil Code § 5720, 2025 text](https://law.justia.com/codes/california/code-civ/division-4/part-5/chapter-8/article-3/section-5720/) | Threshold of qualifying assessment debt or duration of delinquency; other conditions apply. | Search excerpt consulted. Obtain official current statute before reliance. |
+
+### Measurement plan
+
+For each jurisdiction seek aggregate data from courts, county recorders, housing agencies and association regulators on delinquency, payment plans, liens, foreclosure filings, dismissals, completed auctions, redemption, market valuation, net equity retained, eviction and subsequent housing outcomes. Separate assessment principal, fines, interest, management costs, collection and legal fees; distinguish recipients and lawful expenses from any suspected profit or misconduct. Determine denominators, missing records, selection bias, time periods and pre/post-law changes.
+
+For household budgets use after-tax income, local wages, retirement and disability income, essential expenditures, mortgage status, insurance, property tax, utilities, recurring dues and special assessments. Model unavoidable shared infrastructure and maintenance separately from administrative or discretionary costs. Report distribution and household hardship, not just averages. Illustrative fee-to-work-hour calculations use gross wages only and are not representative of actual association members.
+
+Evaluate human consequences including housing instability, potential displacement, disruption to work, school and healthcare, and loss of generational equity; do not infer actual outcomes from filings alone. Study less intrusive collection alternatives and solvency, insurance and safety risks to remaining owners. Any future claimant-level work requires counsel-approved secure intake; no personal data belongs in the public repository.
+
+No nationwide foreclosure count, causal estimate, claimant identification or litigation conclusion is established by this update.
