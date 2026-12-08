@@ -121,6 +121,11 @@ export default function Cases() {
             href="/cases/international-accountability-constitutional-rights"
             description="An independent legal research project on U.S. laws that limit international war crimes accountability, historical cooperation with international courts, and Ninth Amendment and sovereignty questions. Research only: no lawsuit has been filed or authorized."
           />
+          <CaseCard
+            title="Homeowners Association Authority, Residential Property Rights and Constitutional Accountability"
+            href="/cases/hoa-constitutional-accountability"
+            description="Independent pre-litigation research into the sources and limits of HOA powers, constitutional safeguards and case-specific standing. No lawsuit has been filed."
+          />
         </div>
       </main>
 

@@ -40,6 +40,13 @@ Research the First Amendment (speech, association and any compelled association)
 
 For 42 U.S.C. § 1983, identify the particular federal right, actionable deprivation, color of state law, proper defendant, causation, immunities, and remedy. Test direct challenges to state or local requirements separately from claims against private associations. The existence of a public official or an adverse court order is not sufficient by itself. Evaluate sovereign and judicial immunity, Ex parte Young requirements, jurisdictional restrictions and preclusion with counsel.
 
+Additional directly relevant authorities checked December 8, 2026:
+
+- [Gustino v. Stoneybrook West Master Association, No. 20-11667 (11th Cir. Jan. 4, 2021)](https://law.justia.com/cases/federal/appellate-courts/ca11/20-11667/20-11667-2021-01-04.html) (unpublished): ordinary use of state court process and obtaining a judgment do not, without more, make the association a state actor.
+- [Loren v. Sasser, 309 F.3d 1296 (11th Cir. 2002)](https://law.justia.com/cases/federal/appellate-courts/F3/309/1296/506103/): threatened judicial enforcement of a deed restriction was insufficient for the asserted state-action theory.
+- [Cohen v. Kite Hill Community Ass'n, 142 Cal.App.3d 642 (1983)](https://law.justia.com/cases/california/court-of-appeal/3d/142/642.html): California court recognized the quasi-governmental character of association responsibilities in a private-law fiduciary-duty analysis; this characterization is not itself a federal state-action holding.
+- [Gerber v. Longboat Harbour North Condominium, 724 F. Supp. 884 (M.D. Fla. 1989)](https://law.justia.com/cases/federal/district-courts/FSupp/724/884/1468151/): district court discussed judicial enforcement of a speech-restrictive covenant under Shelley. Research subsequent history and distinguish the adverse appellate authorities above before reliance.
+
 ## 3. Chevron and judicial deference: separate doctrines
 
 [Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024)](https://www.law.cornell.edu/supremecourt/text/22-451), decided June 28, 2024, overruled Chevron and requires independent judicial interpretation of federal statutes under the Administrative Procedure Act. It does not abolish state property law, HOA authority, or state-law business-judgment rules.
@@ -99,4 +106,4 @@ Assess independent review of claimed legal authority; transparent written notice
 - [ ] Obtain claimant consent and specific filing authorization; prepare narrowly tailored pleadings and verify allegations.
 - [ ] Establish secure evidence custody and review applicable filing and privacy obligations.
 
-Initial sources above were located in public legal materials on December 8, 2026; this is not a complete citator review or an opinion of counsel. All factual allegations and novel theories require verification. UFA's investigation is institutionally independent of political campaigns. No litigation has commenced, and no particular claimant or defendant has been identified.
+Initial citations are research leads. Selected authorities were checked against publicly available opinions on December 8, 2026; the remaining citations, full procedural histories, statutory effective dates and subsequent treatment require verification. This is not a complete citator review or an opinion of counsel. All factual allegations and novel theories require verification. UFA's investigation is institutionally independent of political campaigns. No litigation has commenced, and no particular claimant or defendant has been identified.
