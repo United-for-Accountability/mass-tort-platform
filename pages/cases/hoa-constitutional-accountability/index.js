@@ -37,6 +37,9 @@ export default function HoaConstitutionalAccountability() {
           <p className="font-semibold">Research open — no lawsuit has been filed.</p>
           <p className="mt-2">No claimant or defendant has been identified, and no finding of unlawful conduct has been made. Independent counsel review and case-specific standing analysis are pending. This is not legal advice or a request for personal evidence.</p>
         </div>
+        <div className="border-l-4 border-blue-800 bg-blue-50 p-5 mb-8">
+          <p className="text-xl font-bold text-blue-900">If our Constitution places limits on the authority of government over the people, under what circumstances can government lawfully authorize a private entity to exercise comparable powers without equivalent protections?</p>
+        </div>
         <Section id="principle" title="The constitutional question">
           <p className="font-semibold">No state should be permitted to evade constitutional restraints by transferring an otherwise constitutionally constrained coercive function to a private organization.</p>
           <p className="mt-3">This proposed principle will be tested against established law. The investigation distinguishes legitimate shared-property maintenance and enforceable reciprocal obligations from possible exercises of state-attributable coercive power. The Constitution ordinarily limits government, not purely private conduct.</p>
