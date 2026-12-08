@@ -126,6 +126,11 @@ export default function Cases() {
             href="/cases/hoa-constitutional-accountability"
             description="Independent pre-litigation research into the sources and limits of HOA powers, constitutional safeguards and case-specific standing. No lawsuit has been filed."
           />
+          <CaseCard
+            title="Homestead Security: Income-Conditioned Ownership of Paid-Off Homes"
+            href="/cases/homestead-security-income-conditioned-ownership"
+            description="Independent pre-litigation research into how property tax, insurance, dues, utility and repair obligations make staying in a paid-off home depend on continuing income, and what protections exist before those debts cost a person their home. No lawsuit has been filed."
+          />
         </div>
       </main>
 
