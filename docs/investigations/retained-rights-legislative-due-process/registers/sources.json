@@ -1,0 +1,695 @@
+{
+ "schema": "ufa.rldp.sources.v1",
+ "verification_levels": {
+  "V1": "Source text retrieved and read on the checked_on date.",
+  "V2": "Proposition confirmed through reputable secondary reporting on the checked_on date; primary text not read.",
+  "R": "Recalled citation; NOT re-checked in this session. Must be verified before reliance.",
+  "FAILED": "Retrieval attempted and failed; proposition not verified."
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "title": "U.S. Const. amend. IX",
+   "url": "https://constitution.congress.gov/constitution/amendment-9/",
+   "type": "constitution",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-002",
+   "title": "U.S. Const. amend. V (Due Process and Takings Clauses)",
+   "url": "https://constitution.congress.gov/constitution/amendment-5/",
+   "type": "constitution",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-003",
+   "title": "U.S. Const. amend. XIV",
+   "url": "https://constitution.congress.gov/constitution/amendment-14/",
+   "type": "constitution",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-004",
+   "title": "U.S. Const. amend. I (Petition Clause)",
+   "url": "https://constitution.congress.gov/constitution/amendment-1/",
+   "type": "constitution",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-005",
+   "title": "U.S. Const. amend. X",
+   "url": "https://constitution.congress.gov/constitution/amendment-10/",
+   "type": "constitution",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-006",
+   "title": "U.S. Const. art. I (including §§ 5, 8, 9, 10)",
+   "url": "https://constitution.congress.gov/constitution/article-1/",
+   "type": "constitution",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-007",
+   "title": "U.S. Const. art. III",
+   "url": "https://constitution.congress.gov/constitution/article-3/",
+   "type": "constitution",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-008",
+   "title": "U.S. Const. art. V",
+   "url": "https://constitution.congress.gov/constitution/article-5/",
+   "type": "constitution",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-009",
+   "title": "U.S. Const. Preamble",
+   "url": "https://constitution.congress.gov/constitution/preamble/",
+   "type": "constitution",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-010",
+   "title": "The Federalist No. 84 (Hamilton)",
+   "url": "https://avalon.law.yale.edu/18th_century/fed84.asp",
+   "type": "historical",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Quotations must be checked against the text."
+  },
+  {
+   "id": "SRC-011",
+   "title": "The Federalist No. 62 (Madison)",
+   "url": "https://avalon.law.yale.edu/18th_century/fed62.asp",
+   "type": "historical",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Quotations must be checked against the text."
+  },
+  {
+   "id": "SRC-012",
+   "title": "The Federalist No. 44 (Madison)",
+   "url": "https://avalon.law.yale.edu/18th_century/fed44.asp",
+   "type": "historical",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Quotations must be checked against the text."
+  },
+  {
+   "id": "SRC-013",
+   "title": "The Federalist No. 10 (Madison)",
+   "url": "https://avalon.law.yale.edu/18th_century/fed10.asp",
+   "type": "historical",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-014",
+   "title": "James Madison, Speech in Congress Proposing Constitutional Amendments (June 8, 1789)",
+   "url": "https://founders.archives.gov/documents/Madison/01-12-02-0126",
+   "type": "historical",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Document identifier recalled; confirm."
+  },
+  {
+   "id": "SRC-015",
+   "title": "Virginia Declaration of Rights (1776)",
+   "url": "https://www.archives.gov/founding-docs/virginia-declaration-of-rights",
+   "type": "historical",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-016",
+   "title": "Declaration of Independence (transcription)",
+   "url": "https://www.archives.gov/founding-docs/declaration-transcript",
+   "type": "historical",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-017",
+   "title": "Magna Carta (1215), English translation",
+   "url": "https://www.bl.uk/magna-carta/articles/magna-carta-english-translation",
+   "type": "historical",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Chapter numbering differs among translations."
+  },
+  {
+   "id": "SRC-018",
+   "title": "Corfield v. Coryell, 6 F. Cas. 546 (C.C.E.D. Pa. 1823)",
+   "url": "https://www.courtlistener.com/?q=%22Corfield+v.+Coryell%22",
+   "type": "case",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-019",
+   "title": "7 U.S.C. § 1639o (hemp definitions)",
+   "url": "https://www.law.cornell.edu/uscode/text/7/1639o",
+   "type": "statute-unofficial-text",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Text may not yet reflect Pub. L. 119-37 § 781; read current text."
+  },
+  {
+   "id": "SRC-020",
+   "title": "Agriculture Improvement Act of 2018, Pub. L. 115-334 (H.R. 2, 115th Cong.)",
+   "url": "https://www.congress.gov/bill/115th-congress/house-bill/2",
+   "type": "public-law",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-021",
+   "title": "Pub. L. 119-37 (continuing appropriations act, Nov. 12, 2025), § 781",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
+   "type": "public-law",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Bill number recalled as H.R. 5371; confirm and read § 781 text (UQ-H7)."
+  },
+  {
+   "id": "SRC-022",
+   "title": "Regulatory Oversight, \"Congress Narrows Federal Definition of Hemp, Effectively Banning Most Intoxicating Hemp Products\" (Dec. 2025)",
+   "url": "https://www.regulatoryoversight.com/2025/12/congress-narrows-federal-definition-of-hemp-effectively-banning-most-intoxicating-hemp-products/",
+   "type": "secondary-law-firm",
+   "verification": "V2",
+   "checked_on": "2026-12-12",
+   "notes": "Search-result summary confirmed the definition changes."
+  },
+  {
+   "id": "SRC-023",
+   "title": "Cannabis Law Blog, \"Federal Intoxicating Hemp Ban Changes Pushed Back Until December 11, 2026\"",
+   "url": "https://www.cannabis-law-blog.com/federal-intoxicating-hemp-ban-changes-pushed-back-until-december-11-2026/",
+   "type": "secondary-law-firm",
+   "verification": "V2",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-024",
+   "title": "Akerman, \"Congress Approves One-Month Delay of Federal Hemp THC Restrictions\"",
+   "url": "https://www.akerman.com/en/perspectives/congress-approves-one-month-delay-of-federal-hemp-thc-restrictions.html",
+   "type": "secondary-law-firm",
+   "verification": "V2",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-025",
+   "title": "CSP Daily News, \"Trump signs bill delaying federal hemp ban until December\"",
+   "url": "https://www.cspdailynews.com/cbdhemp/trump-signs-bill-delaying-federal-hemp-ban-until-december",
+   "type": "news",
+   "verification": "V2",
+   "checked_on": "2026-12-12",
+   "notes": "Reported the stopgap as H.R. 6500."
+  },
+  {
+   "id": "SRC-026",
+   "title": "UPI, \"Federal hemp THC ban takes effect\" (Dec. 11, 2026)",
+   "url": "https://www.upi.com/Top_News/US/2026/12/11/federal-thc-hemp-ban-takes-effect/1231797004843/",
+   "type": "news",
+   "verification": "V2",
+   "checked_on": "2026-12-12",
+   "notes": "Reports no delay in funding bills; pending bipartisan regulation bill."
+  },
+  {
+   "id": "SRC-027",
+   "title": "MPR News, \"The federal hemp-THC ban is now in effect\" (Dec. 11, 2026)",
+   "url": "https://www.mprnews.org/story/2026/12/11/federal-hemp-thc-ban-now-in-effect-what-to-know",
+   "type": "news",
+   "verification": "V2",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-028",
+   "title": "NPR, \"A federal THC ban is a buzzkill for customers and businesses\" (Dec. 11, 2026)",
+   "url": "https://npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+   "type": "news",
+   "verification": "V2",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-029",
+   "title": "CBS News, \"A government hemp ban takes effect today\"",
+   "url": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/",
+   "type": "news",
+   "verification": "V2",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-030",
+   "title": "Cannabis Business Times, \"New lawsuit seeks to stop federal hemp product ban from taking effect\"",
+   "url": "https://www.cannabisbusinesstimes.com/hemp/news/16581043/new-lawsuit-seeks-to-stop-federal-hemp-product-ban-from-taking-effect",
+   "type": "news",
+   "verification": "V2",
+   "checked_on": "2026-12-12",
+   "notes": "Describes N.D. Tex. (Lubbock) complaint filed Dec. 9, 2026; allegations are plaintiffs’."
+  },
+  {
+   "id": "SRC-031",
+   "title": "Marijuana Moment, \"Hemp businesses sue to block federal THC product ban scheduled to take effect on Friday\"",
+   "url": "https://www.marijuanamoment.net/hemp-businesses-sue-to-block-federal-thc-product-ban-scheduled-to-take-effect-on-friday/",
+   "type": "news",
+   "verification": "V2",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-032",
+   "title": "Texas Tribune, Texas hemp THC lawsuit coverage (Aug. 2026)",
+   "url": "https://www.texastribune.org/2026/08/03/texas-hemp-thc-lawsuit-ban-felony/",
+   "type": "news",
+   "verification": "V2",
+   "checked_on": "2026-12-12",
+   "notes": "State-law litigation; distinct from the federal challenge."
+  },
+  {
+   "id": "SRC-033",
+   "title": "Law360, \"Ohio Hemp Law Paused In Dormant Commerce Challenge\"",
+   "url": "https://law360.com/articles/2489875",
+   "type": "news",
+   "verification": "V2",
+   "checked_on": "2026-12-12",
+   "notes": "Paywalled; search summary only."
+  },
+  {
+   "id": "SRC-034",
+   "title": "Lexology, \"Intoxicating Hemp: What Changes on December 11, 2026 and How to Prepare Now\"",
+   "url": "https://www.lexology.com/library/detail.aspx?g=5a9cad3d-6230-4f90-9f11-6b9dd8c77dd3",
+   "type": "secondary-law-firm",
+   "verification": "V2",
+   "checked_on": "2026-12-12",
+   "notes": "Reports some provisions effective Nov. 12, 2026; conflicts with other reports (UQ-H5)."
+  },
+  {
+   "id": "SRC-035",
+   "title": "5 U.S.C. § 553 (APA rulemaking)",
+   "url": "https://www.law.cornell.edu/uscode/text/5/553",
+   "type": "statute-unofficial-text",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-036",
+   "title": "Regulatory Flexibility Act, 5 U.S.C. §§ 601–612",
+   "url": "https://www.law.cornell.edu/uscode/text/5/part-I/chapter-6",
+   "type": "statute-unofficial-text",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-037",
+   "title": "Unfunded Mandates Reform Act of 1995, 2 U.S.C. ch. 17A",
+   "url": "https://www.law.cornell.edu/uscode/text/2/chapter-17A",
+   "type": "statute-unofficial-text",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Points of order are waivable by each House."
+  },
+  {
+   "id": "SRC-038",
+   "title": "Congressional Review Act, 5 U.S.C. §§ 801–808",
+   "url": "https://www.law.cornell.edu/uscode/text/5/part-I/chapter-8",
+   "type": "statute-unofficial-text",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-039",
+   "title": "Lobbying Disclosure Act of 1995, 2 U.S.C. ch. 26",
+   "url": "https://www.law.cornell.edu/uscode/text/2/chapter-26",
+   "type": "statute-unofficial-text",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-040",
+   "title": "U.S. Senate Lobbying Disclosure Act database",
+   "url": "https://lda.senate.gov/",
+   "type": "database",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Research tool for [12] §5."
+  },
+  {
+   "id": "SRC-041",
+   "title": "18 U.S.C. § 207 (post-employment restrictions)",
+   "url": "https://www.law.cornell.edu/uscode/text/18/207",
+   "type": "statute-unofficial-text",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-042",
+   "title": "Worker Adjustment and Retraining Notification Act, 29 U.S.C. ch. 23",
+   "url": "https://www.law.cornell.edu/uscode/text/29/chapter-23",
+   "type": "statute-unofficial-text",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-043",
+   "title": "Trade Adjustment Assistance for workers, 19 U.S.C. § 2271 et seq.",
+   "url": "https://www.law.cornell.edu/uscode/text/19/2271",
+   "type": "statute-unofficial-text",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Program authority reportedly lapsed in 2022; verify."
+  },
+  {
+   "id": "SRC-044",
+   "title": "Fair and Equitable Tobacco Reform Act of 2004 (Tobacco Transition Payment Program), 7 U.S.C. § 518 et seq.",
+   "url": "https://www.law.cornell.edu/uscode/text/7/518",
+   "type": "statute-unofficial-text",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Recalled as about $10 billion funded by assessments on manufacturers and importers; verify."
+  },
+  {
+   "id": "SRC-045",
+   "title": "U.S. Census Bureau, Population Estimates Program",
+   "url": "https://www.census.gov/programs-surveys/popest.html",
+   "type": "government-data",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-046",
+   "title": "U.S. Census Bureau, Citizen Voting Age Population special tabulation",
+   "url": "https://www.census.gov/programs-surveys/decennial-census/about/voting-rights/cvap.html",
+   "type": "government-data",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-047",
+   "title": "Bureau of Justice Statistics",
+   "url": "https://bjs.ojp.gov/",
+   "type": "government-data",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Incarcerated population figures recalled."
+  },
+  {
+   "id": "SRC-048",
+   "title": "HUD Annual Homelessness Assessment Report",
+   "url": "https://www.huduser.gov/portal/datasets/ahar.html",
+   "type": "government-data",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-049",
+   "title": "52 U.S.C. § 30121 (contributions and donations by foreign nationals)",
+   "url": "https://www.law.cornell.edu/uscode/text/52/30121",
+   "type": "statute-unofficial-text",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-050",
+   "title": "Sullivan and von Wachter, \"Job Displacement and Mortality,\" Quarterly Journal of Economics (2009)",
+   "url": "https://scholar.google.com/scholar?q=%22Job%20Displacement%20and%20Mortality%22%20Sullivan%20von%20Wachter",
+   "type": "scholarship",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-051",
+   "title": "Stigler, \"The Theory of Economic Regulation,\" Bell Journal of Economics (1971)",
+   "url": "https://scholar.google.com/scholar?q=%22The%20Theory%20of%20Economic%20Regulation%22%20Stigler",
+   "type": "scholarship",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-052",
+   "title": "Sunstein, \"Naked Preferences and the Constitution,\" 84 Colum. L. Rev. 1689 (1984)",
+   "url": "https://scholar.google.com/scholar?q=%22Naked%20Preferences%20and%20the%20Constitution%22",
+   "type": "scholarship",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-053",
+   "title": "Barnett, Restoring the Lost Constitution: The Presumption of Liberty",
+   "url": "https://scholar.google.com/scholar?q=%22Restoring%20the%20Lost%20Constitution%22%20Barnett",
+   "type": "scholarship",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-054",
+   "title": "Lash, The Lost History of the Ninth Amendment",
+   "url": "https://scholar.google.com/scholar?q=%22The%20Lost%20History%20of%20the%20Ninth%20Amendment%22%20Lash",
+   "type": "scholarship",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-055",
+   "title": "Gilens and Page, \"Testing Theories of American Politics,\" Perspectives on Politics (2014), and published critiques",
+   "url": "https://scholar.google.com/scholar?q=%22Testing%20Theories%20of%20American%20Politics%22%20Gilens%20Page",
+   "type": "scholarship",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Contested findings; cite with critiques."
+  },
+  {
+   "id": "SRC-056",
+   "title": "Olson, The Logic of Collective Action (1965)",
+   "url": "https://scholar.google.com/scholar?q=%22The%20Logic%20of%20Collective%20Action%22%20Olson",
+   "type": "scholarship",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-057",
+   "title": "IACR 24 — PSCLRI framework (this repository)",
+   "url": "https://github.com/United-for-Accountability/mass-tort-platform/blob/main/docs/investigations/international-accountability-constitutional-rights/24-psclri-framework.md",
+   "type": "repository",
+   "verification": "V1",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-058",
+   "title": "IACR 25 — Majority threshold and denominator (this repository)",
+   "url": "https://github.com/United-for-Accountability/mass-tort-platform/blob/main/docs/investigations/international-accountability-constitutional-rights/25-majority-threshold-and-denominator.md",
+   "type": "repository",
+   "verification": "V1",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-059",
+   "title": "IACR 03 — Institutional independence framework (this repository)",
+   "url": "https://github.com/United-for-Accountability/mass-tort-platform/blob/main/docs/investigations/international-accountability-constitutional-rights/03-institutional-independence-framework.md",
+   "type": "repository",
+   "verification": "V1",
+   "checked_on": "2026-12-12",
+   "notes": "§5: campaign requests to start research are logged and refused."
+  },
+  {
+   "id": "SRC-060",
+   "title": "FTCA consent challenge declaration form (this repository)",
+   "url": "https://github.com/United-for-Accountability/mass-tort-platform/blob/main/pages/cases/federal-tort-claims-act/declaration.js",
+   "type": "repository",
+   "verification": "V1",
+   "checked_on": "2026-12-12",
+   "notes": "Writes name, email, phone, location and attestations to Firestore."
+  },
+  {
+   "id": "SRC-061",
+   "title": "People’s Last Resort declaration form (this repository)",
+   "url": "https://github.com/United-for-Accountability/mass-tort-platform/blob/main/pages/cases/peoples-last-resort/declaration.js",
+   "type": "repository",
+   "verification": "V1",
+   "checked_on": "2026-12-12",
+   "notes": "Posts name, email, phone and location to an API route."
+  },
+  {
+   "id": "SRC-062",
+   "title": "IACR 21 — Ninth Amendment retained-rights memorandum (this repository)",
+   "url": "https://github.com/United-for-Accountability/mass-tort-platform/blob/main/docs/investigations/international-accountability-constitutional-rights/21-ninth-amendment-retained-rights.md",
+   "type": "repository",
+   "verification": "V1",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-063",
+   "title": "Gibson v. Matthews, 926 F.2d 532 (6th Cir. 1991)",
+   "url": "https://www.courtlistener.com/?q=%22Gibson+v.+Matthews%22",
+   "type": "case",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-064",
+   "title": "Citizens United v. FEC, 558 U.S. 310 (2010)",
+   "url": "https://supreme.justia.com/cases/federal/us/558/310/",
+   "type": "case",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Ingratiation and access are not corruption."
+  },
+  {
+   "id": "SRC-065",
+   "title": "McDonnell v. United States, 579 U.S. 550 (2016)",
+   "url": "https://supreme.justia.com/cases/federal/us/579/15-474/",
+   "type": "case",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Narrow definition of official act."
+  },
+  {
+   "id": "SRC-066",
+   "title": "United States v. Harriss, 347 U.S. 612 (1954)",
+   "url": "https://supreme.justia.com/cases/federal/us/347/612/",
+   "type": "case",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Lobbying disclosure upheld."
+  },
+  {
+   "id": "SRC-067",
+   "title": "Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992)",
+   "url": "https://supreme.justia.com/cases/federal/us/504/555/",
+   "type": "case",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Standing requires concrete, particularized injury."
+  },
+  {
+   "id": "SRC-068",
+   "title": "Bolling v. Sharpe, 347 U.S. 497 (1954)",
+   "url": "https://supreme.justia.com/cases/federal/us/347/497/",
+   "type": "case",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-069",
+   "title": "FDA, \"5 Things to Know about Delta-8 Tetrahydrocannabinol\"",
+   "url": "https://www.fda.gov/consumers/consumer-updates/5-things-know-about-delta-8-tetrahydrocannabinol-delta-8-thc",
+   "type": "agency-notice",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-070",
+   "title": "Rules of the House of Representatives",
+   "url": "https://rules.house.gov/",
+   "type": "legislative-rules",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-071",
+   "title": "Congressional Budget Office cost estimates",
+   "url": "https://www.cbo.gov/cost-estimates",
+   "type": "agency",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": ""
+  },
+  {
+   "id": "SRC-072",
+   "title": "Jacobson v. Massachusetts, 197 U.S. 11 (1905)",
+   "url": "https://supreme.justia.com/cases/federal/us/197/11/",
+   "type": "case",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Preamble is not a source of power or rights."
+  },
+  {
+   "id": "SRC-073",
+   "title": "Executive Order 12866, Regulatory Planning and Review (1993)",
+   "url": "https://www.archives.gov/files/federal-register/executive-orders/pdf/12866.pdf",
+   "type": "executive-order",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Current amendments and related orders must be checked."
+  },
+  {
+   "id": "SRC-074",
+   "title": "U.S. Census Bureau, 2020 Census adult population release (Aug. 2021)",
+   "url": "https://www.census.gov/library/stories/2021/08/united-states-adult-population-grew-faster-than-nations-total-population-from-2010-to-2020.html",
+   "type": "government-data",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "258.3 million adults recalled."
+  },
+  {
+   "id": "SRC-075",
+   "title": "UK Parliament petitions system",
+   "url": "https://petition.parliament.uk/help",
+   "type": "foreign-practice",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Comparative: response and debate thresholds."
+  },
+  {
+   "id": "SRC-076",
+   "title": "OMB Circular A-4, Regulatory Analysis",
+   "url": "https://obamawhitehouse.archives.gov/omb/circulars_a004_a-4/",
+   "type": "agency-guidance",
+   "verification": "R",
+   "checked_on": "2026-12-12",
+   "notes": "Later revisions must be checked."
+  }
+ ]
+}

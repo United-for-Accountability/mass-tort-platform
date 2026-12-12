@@ -1,0 +1,181 @@
+{
+ "schema": "ufa.rldp.decisions.v1",
+ "statuses": [
+  "open",
+  "requires-separate-approval",
+  "decided"
+ ],
+ "decisions": [
+  {
+   "id": "DEC-01",
+   "title": "Institutional placement and independence: whether UFA leadership independently adopts this scope, or the materials move to the Cordova 2028 repository",
+   "owner": "candidate-and-ufa-leadership",
+   "status": "open",
+   "recommendation": "UFA’s framework requires refusal of campaign-requested research (CLM-37). Either UFA leadership adopts the scope on the record with independent review, or the campaign holds these materials. Do not merge until decided.",
+   "doc": "01",
+   "blocks": "merge"
+  },
+  {
+   "id": "DEC-02",
+   "title": "Final population denominator definition, including citizenship, territories, incarcerated and institutionalized people",
+   "owner": "candidate",
+   "status": "open",
+   "recommendation": "All adult residents of the 50 states, DC and the territories; secondary counts reported for context only.",
+   "doc": "09",
+   "blocks": "stage-D"
+  },
+  {
+   "id": "DEC-03",
+   "title": "Uncertainty margin and conservative certification rule; any proposed exception or modification to the threshold",
+   "owner": "candidate",
+   "status": "open",
+   "recommendation": "Certify only if verified count net of audited invalid rate meets floor(P_upper / 2) + 1. Never lower the threshold.",
+   "doc": "08",
+   "blocks": "stage-D"
+  },
+  {
+   "id": "DEC-04",
+   "title": "Relationship between this standard and the IACR PSCLRI review trigger",
+   "owner": "candidate-and-ufa-leadership",
+   "status": "open",
+   "recommendation": "Separate purposes; one shared denominator and verification design.",
+   "doc": "08",
+   "blocks": "stage-D"
+  },
+  {
+   "id": "DEC-05",
+   "title": "Length of authorization periods and re-verification rules",
+   "owner": "candidate",
+   "status": "open",
+   "recommendation": "Fixed period (e.g., 12 months) with expiry; renewal requires fresh authorization.",
+   "doc": "09",
+   "blocks": "stage-D"
+  },
+  {
+   "id": "DEC-06",
+   "title": "Material-change rule and triggers for renewed authorization; legislative-framework triggers",
+   "owner": "candidate",
+   "status": "open",
+   "recommendation": "Changes to the right, action, remedy or request are presumed material.",
+   "doc": "08",
+   "blocks": "stage-D"
+  },
+  {
+   "id": "DEC-07",
+   "title": "Whether held research should be kept in a private repository rather than this public repository",
+   "owner": "candidate-and-ufa-leadership",
+   "status": "open",
+   "recommendation": "Consider moving held drafts to a private repository; pushing this branch makes them publicly readable.",
+   "doc": "01",
+   "blocks": "none"
+  },
+  {
+   "id": "DEC-08",
+   "title": "Adoption of the legislative outline as a campaign position",
+   "owner": "candidate",
+   "status": "requires-separate-approval",
+   "recommendation": "Do not adopt before independent review.",
+   "doc": "14",
+   "blocks": "publication"
+  },
+  {
+   "id": "DEC-09",
+   "title": "Drafting or presenting any constitutional amendment",
+   "owner": "candidate",
+   "status": "requires-separate-approval",
+   "recommendation": "Not recommended at this stage.",
+   "doc": "15",
+   "blocks": "publication"
+  },
+  {
+   "id": "DEC-10",
+   "title": "Engaging independent reviewers, contacting external parties or incurring expenses",
+   "owner": "candidate",
+   "status": "requires-separate-approval",
+   "recommendation": "Approve reviewer roles and budget first.",
+   "doc": "16",
+   "blocks": "stage-B"
+  },
+  {
+   "id": "DEC-11",
+   "title": "Publishing any public education page or interactive illustration",
+   "owner": "candidate",
+   "status": "requires-separate-approval",
+   "recommendation": "Only after independent review and claim verification to V1.",
+   "doc": "20",
+   "blocks": "stage-B"
+  },
+  {
+   "id": "DEC-12",
+   "title": "Building any collection form, database migration, identity-verification integration or public enrollment",
+   "owner": "candidate",
+   "status": "requires-separate-approval",
+   "recommendation": "Do not build or integrate with existing forms.",
+   "doc": "11",
+   "blocks": "stage-D"
+  },
+  {
+   "id": "DEC-13",
+   "title": "Review of existing FTCA and People’s Last Resort declaration forms against this privacy standard",
+   "owner": "ufa-leadership",
+   "status": "open",
+   "recommendation": "Separate review; outside this initiative’s scope; no changes made here.",
+   "doc": "11",
+   "blocks": "none"
+  },
+  {
+   "id": "DEC-14",
+   "title": "Locate and reconcile the hemp creator-credit article",
+   "owner": "candidate",
+   "status": "open",
+   "recommendation": "Provide its location; reconcile before either is published.",
+   "doc": "12",
+   "blocks": "publication"
+  },
+  {
+   "id": "DEC-15",
+   "title": "Approval of foundational statements for public use",
+   "owner": "candidate",
+   "status": "open",
+   "recommendation": "Use only with ladder labels from [02].",
+   "doc": "02",
+   "blocks": "publication"
+  },
+  {
+   "id": "DEC-16",
+   "title": "Whether non-citizen residents may participate in, and be counted toward, a campaign-run authorization",
+   "owner": "candidate",
+   "status": "open",
+   "recommendation": "Keep in denominator; obtain campaign-finance counsel advice on participation.",
+   "doc": "09",
+   "blocks": "stage-D"
+  },
+  {
+   "id": "DEC-17",
+   "title": "Filing litigation or making referrals",
+   "owner": "candidate",
+   "status": "requires-separate-approval",
+   "recommendation": "Not authorized; no litigation recommended on current precedent.",
+   "doc": "05",
+   "blocks": "stage-E"
+  },
+  {
+   "id": "DEC-18",
+   "title": "Priority order for comparative sector research",
+   "owner": "candidate",
+   "status": "open",
+   "recommendation": "Hemp, agriculture, licensing, energy, AI.",
+   "doc": "13",
+   "blocks": "none"
+  },
+  {
+   "id": "DEC-19",
+   "title": "Merging, deploying or activating any stage beyond research",
+   "owner": "candidate",
+   "status": "requires-separate-approval",
+   "recommendation": "Maintain HOLD.",
+   "doc": "22",
+   "blocks": "merge"
+  }
+ ]
+}
