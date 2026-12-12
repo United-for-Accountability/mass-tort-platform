@@ -1,4 +1,3 @@
-import { doc, getDoc, serverTimestamp, setDoc } from 'firebase/firestore';
 import {
   getPeoplesLastResortState,
   mergePeoplesLastResortCaseState,
@@ -6,7 +5,7 @@ import {
   validCaseStatuses,
   validCourtOutcomes,
 } from '../../../../../data/contingentCases';
-import { db } from '../../../../../lib/firebase';
+import { adminDb, serverTimestamp } from '../../../../../lib/firebaseAdmin';
 import { assertAdminAuthorized, writeCaseAuditLog } from '../../../../../lib/caseAdmin';
 
 function parseThresholdValue(value) {
@@ -27,13 +26,16 @@ export default async function handler(req, res) {
     return;
   }
 
-  const stateRef = doc(db, peoplesLastResortCase.stateCollectionName, peoplesLastResortCase.stateDocumentId);
+  const stateRef = adminDb().collection(peoplesLastResortCase.stateCollectionName).doc(peoplesLastResortCase.stateDocumentId);
+  const readState = async () => {
+    const snapshot = await stateRef.get();
+    const data = snapshot.exists ? snapshot.data() : {};
+    return { ...data, updatedAt: data.updatedAt?.toDate?.().toISOString() ?? null };
+  };
 
   try {
     if (req.method === 'GET') {
-      const statusDoc = await getDoc(stateRef);
-      const statusData = statusDoc.exists() ? statusDoc.data() : {};
-      const state = getPeoplesLastResortState(mergePeoplesLastResortCaseState(statusData));
+      const state = getPeoplesLastResortState(mergePeoplesLastResortCaseState(await readState()));
       return res.status(200).json({ state });
     }
 
@@ -67,18 +69,18 @@ export default async function handler(req, res) {
       }
 
       if (publicBenchmarkLabel !== undefined) {
-        updates.publicBenchmarkLabel = (publicBenchmarkLabel ?? '').toString().trim();
+        updates.publicBenchmarkLabel = (publicBenchmarkLabel ?? '').toString().trim().slice(0, 2000);
       }
 
       if (explanatoryNotice !== undefined) {
-        updates.explanatoryNotice = (explanatoryNotice ?? '').toString().trim();
+        updates.explanatoryNotice = (explanatoryNotice ?? '').toString().trim().slice(0, 5000);
       }
 
       if (thresholdValue !== undefined) {
         updates.thresholdValue = parseThresholdValue(thresholdValue);
       }
 
-      await setDoc(stateRef, updates, { merge: true });
+      await stateRef.set(updates, { merge: true });
 
       await writeCaseAuditLog({
         caseSlug: peoplesLastResortCase.slug,
@@ -93,9 +95,7 @@ export default async function handler(req, res) {
         },
       });
 
-      const updatedDoc = await getDoc(stateRef);
-      const updatedData = updatedDoc.exists() ? updatedDoc.data() : {};
-      const state = getPeoplesLastResortState(mergePeoplesLastResortCaseState(updatedData));
+      const state = getPeoplesLastResortState(mergePeoplesLastResortCaseState(await readState()));
       return res.status(200).json({ ok: true, state });
     }
 

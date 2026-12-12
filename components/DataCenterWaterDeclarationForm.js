@@ -1,8 +1,7 @@
 import Head from 'next/head';
 import { useState } from 'react';
 import ReCAPTCHA from 'react-google-recaptcha';
-import { addDoc, collection, Timestamp } from 'firebase/firestore';
-import { db } from '../lib/firebase';
+import { submitDeclaration } from '../lib/submitDeclaration';
 import Navbar from './Navbar';
 import Footer from './Footer';
 
@@ -89,14 +88,7 @@ export default function DataCenterWaterDeclarationForm() {
     setSubmitting(true);
 
     try {
-      await addDoc(collection(db, 'DeclarationOfEnvironmentalExtraction'), {
-        ...formData,
-        intakeCategory: 'data-center-water-rights',
-        caseSlug: 'data-center-water-rights',
-        caseTitle: 'Data Center Water Rights & Community Harm Investigation',
-        submittedAt: Timestamp.now(),
-        clientSignedAt: new Date().toISOString()
-      });
+      await submitDeclaration('data-center-water-rights', captchaToken, formData);
 
       setSubmitted(true);
       setFormData(initialFormData);
@@ -104,7 +96,7 @@ export default function DataCenterWaterDeclarationForm() {
       event.target.reset();
     } catch (error) {
       console.error('Error submitting data center water declaration:', error);
-      setErrorMessage('Your declaration could not be submitted. Please try again later.');
+      setErrorMessage(error.message);
     } finally {
       setSubmitting(false);
     }

@@ -26,10 +26,21 @@ If a restricted environment prevents Turbopack from starting local workers, run
 ## Dependency maintenance
 
 Commit `package-lock.json` with dependency changes and use `npm ci` for reproducible installs.
-The Firestore dependency currently pins an older gRPC release; a scoped override in
-`package.json` selects patched gRPC 1.14.7 or newer. Review this override when upgrading
-Firebase and remove it once Firestore selects a patched version itself.
+
+## Firebase
+
+Browsers never talk to Firebase directly. Every form posts to an API route, which verifies
+reCAPTCHA and writes with the Firebase Admin SDK (`lib/firebaseAdmin.js`). Public declaration
+forms are registered in `lib/declarationForms.mjs`; add new forms there.
+
+Server environment variables:
+
+- `FIREBASE_SERVICE_ACCOUNT` — the service account key JSON (raw or base64-encoded).
+- `RECAPTCHA_SECRET_KEY`, `NEXT_PUBLIC_RECAPTCHA_SITE_KEY` — reCAPTCHA v2 keys.
+- `CASE_ADMIN_TOKEN` — bearer token for the People's Last Resort admin routes.
+
+`firestore.rules` and `storage.rules` deny all browser access. Deploy them only after the
+server code and `FIREBASE_SERVICE_ACCOUNT` are live: `firebase deploy --only firestore:rules`.
 
 The regression tests cover admin token comparison, CSV formula injection, strict consent,
-CAPTCHA verification, and submission request validation. Production Firebase rules,
-credentials, and external service configuration require a separate deployment review.
+CAPTCHA verification, and submission validation, including the declaration form registry.

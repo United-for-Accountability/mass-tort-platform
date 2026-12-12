@@ -1,8 +1,7 @@
 import Head from 'next/head';
 import { useState } from 'react';
 import ReCAPTCHA from 'react-google-recaptcha';
-import { addDoc, collection, Timestamp } from 'firebase/firestore';
-import { db } from '../lib/firebase';
+import { submitDeclaration } from '../lib/submitDeclaration';
 import Navbar from './Navbar';
 import Footer from './Footer';
 
@@ -111,14 +110,7 @@ export default function PrivacySurveillanceDeclarationForm() {
     setSubmitting(true);
 
     try {
-      await addDoc(collection(db, 'DeclarationOfCivilConstitutionalViolations'), {
-        ...formData,
-        intakeCategory: 'privacy-surveillance-rights',
-        caseSlug: 'privacy-surveillance-rights',
-        caseTitle: 'Privacy, Surveillance & Corporate Control Investigation',
-        submittedAt: Timestamp.now(),
-        clientSignedAt: new Date().toISOString()
-      });
+      await submitDeclaration('privacy-surveillance-rights', captchaToken, formData);
 
       setSubmitted(true);
       setFormData(initialFormData);
@@ -126,7 +118,7 @@ export default function PrivacySurveillanceDeclarationForm() {
       event.target.reset();
     } catch (error) {
       console.error('Error submitting privacy and surveillance declaration:', error);
-      setErrorMessage('Your declaration could not be submitted. Please try again later.');
+      setErrorMessage(error.message);
     } finally {
       setSubmitting(false);
     }

@@ -1,10 +1,9 @@
 import Head from 'next/head';
 import { useState } from 'react';
 import ReCAPTCHA from 'react-google-recaptcha';
-import { addDoc, collection, Timestamp } from 'firebase/firestore';
 import Navbar from '../../../components/Navbar';
 import Footer from '../../../components/Footer';
-import { db } from '../../../lib/firebase';
+import { submitDeclaration } from '../../../lib/submitDeclaration';
 import { getFtcaConsentChallengeState } from '../../../data/contingentCases';
 
 export default function FederalTortClaimsActDeclaration() {
@@ -59,22 +58,13 @@ export default function FederalTortClaimsActDeclaration() {
     }
 
     try {
-      await addDoc(collection(db, caseState.collectionName), {
-        ...formData,
-        caseSlug: caseState.slug,
-        caseTitle: caseState.title,
-        activationMode: caseState.activationMode,
-        thresholdType: caseState.thresholdType,
-        verification_status: 'pending-review',
-        counted_toward_threshold: false,
-        submittedAt: Timestamp.now(),
-        clientSignedAt: new Date().toISOString()
-      });
+      await submitDeclaration('federal-tort-claims-act', captchaToken, formData);
       setSubmitted(true);
       setFormData(initialFormData);
       event.target.reset();
     } catch (error) {
       console.error('Error submitting FTCA declaration:', error);
+      alert(error.message);
     }
   };
 

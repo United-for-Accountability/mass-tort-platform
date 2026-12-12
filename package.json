@@ -13,7 +13,7 @@
   "dependencies": {
     "@tailwindcss/postcss": "^4.3.5",
     "@vercel/analytics": "^2.0.1",
-    "firebase": "^12.19.0",
+    "firebase-admin": "^14.5.1",
     "formidable": "^3.5.4",
     "next": "^16.4.6",
     "openai": "^7.57.0",
@@ -32,9 +32,6 @@
     "node": ">=24 <25"
   },
   "overrides": {
-    "@firebase/firestore": {
-      "@grpc/grpc-js": "^1.14.7"
-    },
     "firebase-tools": {
       "tar@7": "8.1.7",
       "archiver-utils": {

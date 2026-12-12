@@ -1,8 +1,7 @@
 import Head from 'next/head';
 import { useState } from 'react';
 import ReCAPTCHA from 'react-google-recaptcha';
-import { collection, addDoc, Timestamp } from 'firebase/firestore';
-import { db } from '../lib/firebase';
+import { submitDeclaration } from '../lib/submitDeclaration';
 import Navbar from './Navbar';
 import Footer from './Footer';
 import SigningForSection from './SigningForSection';
@@ -98,18 +97,13 @@ export default function CaseDeclarationForm({ caseData }) {
     }
 
     try {
-      const submissionData = { ...formData };
-      delete submissionData.authority_file;
-      submissionData.submittedAt = Timestamp.now();
-      submissionData.clientSignedAt = new Date().toISOString();
-      submissionData.caseSlug = caseData.slug;
-      submissionData.caseTitle = caseData.title;
-      await addDoc(collection(db, caseData.collectionName), submissionData);
+      await submitDeclaration(caseData.slug, captchaToken, formData);
       setSubmitted(true);
       setFormData(initialFormData);
       e.target.reset();
     } catch (err) {
       console.error('Error submitting declaration:', err);
+      alert(err.message);
     }
   };
 
