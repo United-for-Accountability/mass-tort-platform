@@ -2,8 +2,7 @@ import Head from 'next/head';
 import Link from 'next/link';
 import { useState } from 'react';
 import ReCAPTCHA from 'react-google-recaptcha';
-import { addDoc, collection, Timestamp } from 'firebase/firestore';
-import { db } from '../lib/firebase';
+import { submitDeclaration } from '../lib/submitDeclaration';
 import Navbar from './Navbar';
 import Footer from './Footer';
 
@@ -98,15 +97,7 @@ export default function PublicAuthorityDeclarationForm() {
     setSubmitting(true);
 
     try {
-      await addDoc(collection(db, 'DeclarationOfUnauthorizedRule'), {
-        ...formData,
-        intakeCategory: CASE_SLUG,
-        caseSlug: CASE_SLUG,
-        caseTitle: CASE_TITLE,
-        verificationStatus: 'unverified',
-        submittedAt: Timestamp.now(),
-        clientSignedAt: new Date().toISOString()
-      });
+      await submitDeclaration('federal-privatization-public-authority', captchaToken, formData);
 
       setSubmitted(true);
       setFormData(initialFormData);
@@ -114,7 +105,7 @@ export default function PublicAuthorityDeclarationForm() {
       event.target.reset();
     } catch (error) {
       console.error('Error submitting public authority declaration:', error);
-      setErrorMessage('Your submission could not be sent. Please try again later.');
+      setErrorMessage(error.message);
     } finally {
       setSubmitting(false);
     }

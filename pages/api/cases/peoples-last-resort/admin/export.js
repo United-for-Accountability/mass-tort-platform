@@ -1,7 +1,6 @@
 import { csvEscape } from '../../../../../lib/security.mjs';
-import { collection, getDocs, query, where } from 'firebase/firestore';
 import { peoplesLastResortCase } from '../../../../../data/contingentCases';
-import { db } from '../../../../../lib/firebase';
+import { adminDb } from '../../../../../lib/firebaseAdmin';
 import { assertAdminAuthorized, writeCaseAuditLog } from '../../../../../lib/caseAdmin';
 
 export default async function handler(req, res) {
@@ -14,13 +13,11 @@ export default async function handler(req, res) {
   }
 
   try {
-    const exportQuery = query(
-      collection(db, peoplesLastResortCase.collectionName),
-      where('verification_status', '==', 'verified'),
-      where('counted_toward_threshold', '==', true)
-    );
-
-    const snapshot = await getDocs(exportQuery);
+    const snapshot = await adminDb()
+      .collection(peoplesLastResortCase.collectionName)
+      .where('verification_status', '==', 'verified')
+      .where('counted_toward_threshold', '==', true)
+      .get();
     const headers = [
       'id',
       'fullName',

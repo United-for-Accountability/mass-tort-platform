@@ -13,25 +13,47 @@
   "dependencies": {
     "@tailwindcss/postcss": "^4.3.5",
     "@vercel/analytics": "^2.0.1",
-    "firebase": "^12.19.0",
+    "firebase-admin": "^14.6.0",
     "formidable": "^3.5.4",
-    "next": "^16.4.6",
-    "openai": "^7.57.0",
+    "next": "^16.5.1",
+    "openai": "^7.74.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-google-recaptcha": "^3.1.0"
   },
   "devDependencies": {
-    "autoprefixer": "^10.6.2",
-    "postcss": "^8.5.33",
+    "autoprefixer": "^10.7.1",
+    "firebase-tools": "15.39.0",
+    "postcss": "^8.5.35",
+    "supabase": "3.6.0",
     "tailwindcss": "^4.3.5"
   },
   "engines": {
     "node": ">=24 <25"
   },
   "overrides": {
-    "@firebase/firestore": {
-      "@grpc/grpc-js": "^1.14.7"
+    "firebase-tools": {
+      "tar@7": "8.1.7",
+      "archiver-utils": {
+        "glob": "14.0.9"
+      },
+      "exegesis": {
+        "glob": "14.0.9"
+      },
+      "rimraf": {
+        "glob": "14.0.9"
+      },
+      "gaxios@6": {
+        "uuid": "11.1.1"
+      },
+      "@google-cloud/pubsub": {
+        "@opentelemetry/core": "2.8.0"
+      }
     }
+  },
+  "allowScripts": {
+    "@firebase/util": false,
+    "protobufjs": false,
+    "re2": false
   }
 }

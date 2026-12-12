@@ -1,8 +1,7 @@
 import Head from 'next/head';
 import { useState } from 'react';
 import ReCAPTCHA from 'react-google-recaptcha';
-import { collection, addDoc, Timestamp } from 'firebase/firestore';
-import { db } from '../../../lib/firebase';
+import { submitDeclaration } from '../../../lib/submitDeclaration';
 import Navbar from '../../../components/Navbar';
 import Footer from '../../../components/Footer';
 import SigningForSection from '../../../components/SigningForSection';
@@ -98,16 +97,13 @@ export default function DeclarationForm() {
     }
 
     try {
-      const submissionData = { ...formData };
-      delete submissionData.authority_file;
-      submissionData.submittedAt = Timestamp.now();
-      submissionData.clientSignedAt = new Date().toISOString();
-      await addDoc(collection(db, 'DeclarationOfUnauthorizedRule'), submissionData);
+      await submitDeclaration('unauthorized-rule', captchaToken, formData);
       setSubmitted(true);
       setFormData(initialFormData);
       e.target.reset();
     } catch (err) {
       console.error('🔥 Error submitting declaration:', err);
+      alert(err.message);
     }
   };
 

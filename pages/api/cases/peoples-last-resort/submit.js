@@ -1,10 +1,11 @@
 import { verifyRecaptcha, hasRequiredConsent } from '../../../../lib/security.mjs';
-import { addDoc, collection, serverTimestamp } from 'firebase/firestore';
-import { db } from '../../../../lib/firebase';
+import { adminDb, serverTimestamp } from '../../../../lib/firebaseAdmin';
 import { peoplesLastResortCase } from '../../../../data/contingentCases';
 
+const MAX_TEXT = 20000;
+
 function cleanString(value) {
-  return typeof value === 'string' ? value.trim() : '';
+  return typeof value === 'string' ? value.trim().slice(0, MAX_TEXT) : '';
 }
 
 export default async function handler(req, res) {
@@ -69,7 +70,11 @@ export default async function handler(req, res) {
       return res.status(400).json({ error: 'You must be an adult to join this contingent declaration.' });
     }
 
-    const submissionRef = await addDoc(collection(db, peoplesLastResortCase.collectionName), {
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(requiredFields.email)) {
+      return res.status(400).json({ error: 'Please enter a valid email address.' });
+    }
+
+    const submissionRef = await adminDb().collection(peoplesLastResortCase.collectionName).add({
       caseSlug: peoplesLastResortCase.slug,
       caseTitle: peoplesLastResortCase.title,
       activationMode: peoplesLastResortCase.activationMode,

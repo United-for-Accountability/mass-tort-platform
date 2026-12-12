@@ -1,6 +1,5 @@
-import { doc, getDoc, serverTimestamp, updateDoc } from 'firebase/firestore';
 import { peoplesLastResortCase, validVerificationStatuses } from '../../../../../../data/contingentCases';
-import { db } from '../../../../../../lib/firebase';
+import { adminDb, serverTimestamp } from '../../../../../../lib/firebaseAdmin';
 import { assertAdminAuthorized, writeCaseAuditLog } from '../../../../../../lib/caseAdmin';
 
 export default async function handler(req, res) {
@@ -13,7 +12,7 @@ export default async function handler(req, res) {
   }
 
   const { submissionId } = req.query;
-  if (!submissionId || typeof submissionId !== 'string') {
+  if (typeof submissionId !== 'string' || !/^[A-Za-z0-9_-]{1,128}$/.test(submissionId)) {
     return res.status(400).json({ error: 'Submission ID is required.' });
   }
 
@@ -26,16 +25,16 @@ export default async function handler(req, res) {
   const counted = verification_status === 'verified' ? Boolean(counted_toward_threshold) : false;
 
   try {
-    const submissionRef = doc(db, peoplesLastResortCase.collectionName, submissionId);
-    const snapshot = await getDoc(submissionRef);
-    if (!snapshot.exists()) {
+    const submissionRef = adminDb().collection(peoplesLastResortCase.collectionName).doc(submissionId);
+    const snapshot = await submissionRef.get();
+    if (!snapshot.exists) {
       return res.status(404).json({ error: 'Submission not found.' });
     }
 
-    await updateDoc(submissionRef, {
+    await submissionRef.update({
       verification_status,
       counted_toward_threshold: counted,
-      review_note: (review_note ?? '').toString().trim(),
+      review_note: (review_note ?? '').toString().trim().slice(0, 5000),
       reviewedAt: serverTimestamp(),
     });
 

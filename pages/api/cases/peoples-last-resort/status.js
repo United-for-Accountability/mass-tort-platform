@@ -3,34 +3,21 @@ import {
   mergePeoplesLastResortCaseState,
   peoplesLastResortCase
 } from '../../../../data/contingentCases';
-import { collection, doc, getDoc, getDocs } from 'firebase/firestore';
-import { db } from '../../../../lib/firebase';
+import { adminDb } from '../../../../lib/firebaseAdmin';
 
-function summarizeVerification(snapshot) {
-  let verifiedCount = 0;
-  let pendingCount = 0;
-  let rejectedCount = 0;
-
-  snapshot.forEach((submission) => {
-    const row = submission.data();
-
-    if (row.verification_status === 'verified' && row.counted_toward_threshold) {
-      verifiedCount += 1;
-      return;
-    }
-
-    if (row.verification_status === 'rejected') {
-      rejectedCount += 1;
-      return;
-    }
-
-    pendingCount += 1;
-  });
+// Count with aggregation queries instead of downloading every submission.
+async function summarizeVerification(submissions) {
+  const count = async (query) => (await query.count().get()).data().count;
+  const [rawSubmissionCount, verifiedCount, rejectedCount] = await Promise.all([
+    count(submissions),
+    count(submissions.where('verification_status', '==', 'verified').where('counted_toward_threshold', '==', true)),
+    count(submissions.where('verification_status', '==', 'rejected')),
+  ]);
 
   return {
-    rawSubmissionCount: snapshot.size,
+    rawSubmissionCount,
     verifiedCount,
-    pendingCount,
+    pendingCount: Math.max(0, rawSubmissionCount - verifiedCount - rejectedCount),
     rejectedCount,
   };
 }
@@ -41,17 +28,14 @@ export default async function handler(req, res) {
   }
 
   try {
-    const stateRef = doc(
-      db,
-      peoplesLastResortCase.stateCollectionName,
-      peoplesLastResortCase.stateDocumentId
-    );
-    const statusDoc = await getDoc(stateRef);
-    const statusData = statusDoc.exists() ? statusDoc.data() : {};
+    const db = adminDb();
+    const statusDoc = await db
+      .collection(peoplesLastResortCase.stateCollectionName)
+      .doc(peoplesLastResortCase.stateDocumentId)
+      .get();
+    const statusData = statusDoc.exists ? statusDoc.data() : {};
 
-    const submissionsRef = collection(db, peoplesLastResortCase.collectionName);
-    const submissionsSnapshot = await getDocs(submissionsRef);
-    const verificationSummary = summarizeVerification(submissionsSnapshot);
+    const verificationSummary = await summarizeVerification(db.collection(peoplesLastResortCase.collectionName));
 
     const state = getPeoplesLastResortState(
       mergePeoplesLastResortCaseState({
@@ -60,6 +44,7 @@ export default async function handler(req, res) {
       })
     );
 
+    res.setHeader('Cache-Control', 'public, s-maxage=60, stale-while-revalidate=300');
     return res.status(200).json({
       slug: state.slug,
       title: state.title,
@@ -81,7 +66,7 @@ export default async function handler(req, res) {
       publicBenchmarkLabel: state.publicBenchmarkLabel,
       explanatoryNotice: state.explanatoryNotice,
       verificationStandard: state.verificationStandard,
-      updatedAt: statusData.updatedAt ?? null,
+      updatedAt: statusData.updatedAt?.toDate?.().toISOString() ?? null,
     });
   } catch (error) {
     console.error('Error loading People\'s Last Resort status:', error);

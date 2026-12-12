@@ -2,9 +2,7 @@ import { verifyRecaptcha } from '../../lib/security.mjs';
 import formidable from 'formidable';
 import crypto from 'crypto';
 import { promises as fs } from 'fs';
-import { collection, addDoc, serverTimestamp } from 'firebase/firestore';
-import { ref as storageRef, uploadBytes, getDownloadURL } from 'firebase/storage';
-import { db, storage } from '../../lib/firebase';
+import { adminBucket, adminDb, serverTimestamp } from '../../lib/firebaseAdmin';
 
 export const config = { api: { bodyParser: false } };
 
@@ -42,7 +40,8 @@ export default async function handler(req, res) {
       if (!consent_checked || !signature_name) return res.status(400).json({ error: 'Consent and signature are required.' });
 
       // Validation for authority
-      let authority_file_url = null;
+      // Stored privately; reviewers access it with server credentials, never a public URL.
+      let authority_file_path = null;
       const authority_type = fd('authority_type');
       const isMinor = sign_for === 'minor';
       const isIncapacity = sign_for === 'incapacity';
@@ -68,8 +67,8 @@ export default async function handler(req, res) {
             : extension === 'png' && buffer.subarray(0, 8).equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]));
           if (!validContent) return res.status(400).json({ error: 'Only PDF, JPG, and PNG authority documents are allowed.' });
           const path = `authority/${crypto.randomUUID()}.${extension}`;
-          await uploadBytes(storageRef(storage, path), buffer, { contentType: file.mimetype });
-          authority_file_url = await getDownloadURL(storageRef(storage, path));
+          await adminBucket().file(path).save(buffer, { contentType: file.mimetype, resumable: false });
+          authority_file_path = path;
         } else if (attestation) {
           if (!(fd('authority_attestation') === 'on' || fd('authority_attestation') === 'true')) {
             return res.status(400).json({ error: 'Attestation checkbox required.' });
@@ -80,7 +79,7 @@ export default async function handler(req, res) {
       const signature_date = new Date().toISOString();
       const signature_hash = crypto.createHash('sha256').update(`${signature_name}|${signature_date}|${ip}`).digest('hex');
 
-      await addDoc(collection(db, 'Declarations'), {
+      await adminDb().collection('Declarations').add({
         firstName: fd('firstName'),
         lastName: fd('lastName'),
         email: fd('email'),
@@ -104,7 +103,7 @@ export default async function handler(req, res) {
         rep_state: fd('rep_state'),
         rep_zip: fd('rep_zip'),
         authority_type,
-        authority_file_url,
+        authority_file_path,
         authority_attestation: fd('authority_attestation') === 'on' || fd('authority_attestation') === 'true',
         consent_checked,
         consent_version: 'v1.3 – 2025-08-10',
@@ -113,7 +112,7 @@ export default async function handler(req, res) {
         signature_date,
         signature_hash,
         ip_address: ip,
-        user_agent: ua,
+        user_agent: ua.toString().slice(0, 500),
         clientSignedAt,
         created_at: serverTimestamp(),
       });
