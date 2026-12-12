@@ -60,3 +60,10 @@ No collection of identifiable youth records, direct outreach to minors, public i
 - Related internal methodology: [Legislative Beneficiaries and Public Interest Verification](../legislative-beneficiary-public-interest/README.md).
 
 Source links are starting points, not a completed evidence review. No national prevalence estimate, causal finding, constitutional conclusion or recommendation is adopted in this phase.
+
+## 7. Supplemental research tracks (December 12, 2026)
+
+- [02 — Reported worker experience](02-reported-worker-experience.md): campaign-reported experience, a lead requiring independent corroboration; not evidence of exception usage.
+- [03 — Legislative representation, financial beneficiaries and intergenerational opportunity](03-legislative-beneficiaries-and-intergenerational-opportunity.md): proposed equal human representation and economic burden principle; employer/ownership benefit and competition analysis; prices, tips and public cost shifting; age-related costs and cumulative effects on youth autonomy and future productive capacity; legislative alternatives and evaluation.
+
+Stakeholder position: young people deserve a fair opportunity to build their futures, including age-neutral wage floors and safe working conditions. Research conclusions remain independent; all existing privacy, legal and methods gates apply. No change to deployment or adoption status.
