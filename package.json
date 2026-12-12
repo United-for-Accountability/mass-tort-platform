@@ -13,18 +13,18 @@
   "dependencies": {
     "@tailwindcss/postcss": "^4.3.5",
     "@vercel/analytics": "^2.0.1",
-    "firebase-admin": "^14.5.1",
+    "firebase-admin": "^14.6.0",
     "formidable": "^3.5.4",
-    "next": "^16.4.6",
-    "openai": "^7.57.0",
+    "next": "^16.5.1",
+    "openai": "^7.74.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-google-recaptcha": "^3.1.0"
   },
   "devDependencies": {
-    "autoprefixer": "^10.6.2",
+    "autoprefixer": "^10.7.1",
     "firebase-tools": "15.39.0",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.35",
     "supabase": "3.6.0",
     "tailwindcss": "^4.3.5"
   },
@@ -50,5 +50,10 @@
         "@opentelemetry/core": "2.8.0"
       }
     }
+  },
+  "allowScripts": {
+    "@firebase/util": false,
+    "protobufjs": false,
+    "re2": false
   }
 }
