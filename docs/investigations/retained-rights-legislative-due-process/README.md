@@ -27,7 +27,7 @@ UFA must remain able to scrutinize any administration, including a Cordova admin
 
 ## Visibility notice
 
-This repository is **public**. The files here contain only public-source legal research: no personal data, no participant data and no accusations against named people. The website build does not serve files under `docs/`. The campaign-governance drafts appeared in this branch's first commit (620b6be) and remain in its public history unless that history is rewritten (DEC-07, RSK-09).
+This repository is **public**. The files here contain only public-source legal research: no personal data, no participant data and no accusations against named people. The website build does not serve files under `docs/`. The campaign-governance drafts appeared in this branch's first commit (620b6be) and remain in its public history, which is preserved by decision (DEC-07, RSK-09). Going forward, unpublished campaign-directed research is developed in the private campaign repository (DEC-21; [23](23-ufa-independent-adoption-record.md) §6).
 
 ## Documents
 

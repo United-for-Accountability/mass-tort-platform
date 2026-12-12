@@ -38,3 +38,21 @@ For each component, UFA leadership records: **Adopt**, **Adopt with modification
 ## 4. Until a decision is recorded
 
 The PR stays in draft. Nothing in this folder is merged, published or cited as UFA's position (DEC-20).
+
+## 5. Original public exposure (RSK-09, DEC-07)
+
+| Item | Record |
+| --- | --- |
+| What happened | On 2026-12-12, the first commit on this branch (620b6be) pushed unpublished campaign-governance drafts (documents 08–11, 14 and 22) to this public repository. They were removed from the branch head the same day (commit 6f28eea). |
+| Exposure | The drafts remain readable in the branch's public history. |
+| Review of content | A scan of 620b6be on 2026-12-12 found no personal information, no credentials and no confidential material. The only email addresses are GitHub noreply commit addresses, and the only personal name is the requester's own public name. |
+| Decision | Preserve 620b6be and the complete research history. No history rewrite, force-push or branch deletion. Revisit only if personal information, credentials or genuinely confidential material is identified. |
+| Campaign materials | Recovered and integrated into the private Cordova 2028 repository through a separate session. UFA takes no further action on them. |
+
+## 6. Prospective standard (DEC-21)
+
+**Unpublished campaign-directed research is developed in the private campaign repository, not pushed to UFA's public repository.** A campaign request for UFA research is received only as a logged outside request under [IACR 03](../international-accountability-constitutional-rights/03-institutional-independence-framework.md). UFA decides independently, in an adoption record like this one, whether to research it, before any UFA research begins (RSK-19).
+
+## 7. Institutional independence (DEC-22)
+
+UFA keeps its full institutional independence, including its ability to investigate and scrutinize a future Cordova administration as rigorously as any other. No campaign recommendation, including the recommendation that led to this separation, binds UFA's adoption decision in §2.

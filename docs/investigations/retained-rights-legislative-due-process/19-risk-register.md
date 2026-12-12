@@ -14,7 +14,7 @@ Generated from [registers/risks.json](registers/risks.json). Standing review que
 | RSK-06 | Coercion or retaliation against participants | low | high | Private participation; withdrawal; no third-party visibility (transferred to the campaign repository) | 21 | campaign |
 | RSK-07 | Exclusion of people without internet, ID, fixed address or full access, who remain in the denominator | high | medium | Offline and assisted channels; accessibility review (transferred to the campaign repository) | 21 | campaign |
 | RSK-08 | Campaign-finance or tax-status problems from campaign direction of UFA research or shared resources | medium | high | Campaign governance moved out of UFA; UFA adoption decided independently (DEC-01) | 23 | candidate-and-ufa-leadership |
-| RSK-09 | Held research becomes public through the public repository before review | high | medium | Campaign-governance drafts removed from this public PR (DEC-07); consider rewriting branch history to remove commit 620b6be | 01 | research-lead |
+| RSK-09 | Original public exposure: campaign-governance drafts were pushed to the public UFA repository in commit 620b6be and remain readable in branch history | high | low | Occurred 2026-12-12. Drafts removed from the branch head; history preserved by decision (DEC-07). Scan found no personal information, credentials or confidential material. Prevented going forward by DEC-21. | 23 | ufa-leadership |
 | RSK-10 | Lobbying research implies wrongdoing by lawful petitioners | medium | high | Guardrails in [06] section 8 and [12] section 5; claim standard | 06 | research-lead |
 | RSK-11 | Projected economic losses reported as confirmed outcomes | medium | medium | Projected-versus-confirmed labels; monitoring plan | 12 | research-lead |
 | RSK-12 | Economic hardship equated with death in public messaging | medium | high | Separate evidence track; framing rules in [07] Part B5 | 07 | research-lead |
@@ -24,3 +24,4 @@ Generated from [registers/risks.json](registers/risks.json). Standing review que
 | RSK-16 | Uneven standards: framework applied only to opponents’ legislation | medium | high | Equal-standards rule; apply to a Cordova administration | 16 | research-lead |
 | RSK-17 | Recalled citations contain errors | medium | medium | Raise every relied-upon claim to V1 before use | 17 | research-lead |
 | RSK-18 | Foreign-national participation issues in a campaign-run authorization | low | medium | Counsel review (DEC-16) (transferred to the campaign repository) | 21 | campaign |
+| RSK-19 | Future campaign-directed research developed in, or pushed to, the public UFA repository | low | medium | Prospective standard DEC-21; requests logged in a UFA adoption record before any UFA research begins | 23 | ufa-leadership |

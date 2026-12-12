@@ -80,12 +80,12 @@
   },
   {
    "id": "RSK-09",
-   "title": "Held research becomes public through the public repository before review",
+   "title": "Original public exposure: campaign-governance drafts were pushed to the public UFA repository in commit 620b6be and remain readable in branch history",
    "likelihood": "high",
-   "severity": "medium",
-   "mitigation": "Campaign-governance drafts removed from this public PR (DEC-07); consider rewriting branch history to remove commit 620b6be",
-   "doc": "01",
-   "owner": "research-lead"
+   "severity": "low",
+   "mitigation": "Occurred 2026-12-12. Drafts removed from the branch head; history preserved by decision (DEC-07). Scan found no personal information, credentials or confidential material. Prevented going forward by DEC-21.",
+   "doc": "23",
+   "owner": "ufa-leadership"
   },
   {
    "id": "RSK-10",
@@ -167,6 +167,15 @@
    "mitigation": "Counsel review (DEC-16) (transferred to the campaign repository)",
    "doc": "21",
    "owner": "campaign"
+  },
+  {
+   "id": "RSK-19",
+   "title": "Future campaign-directed research developed in, or pushed to, the public UFA repository",
+   "likelihood": "low",
+   "severity": "medium",
+   "mitigation": "Prospective standard DEC-21; requests logged in a UFA adoption record before any UFA research begins",
+   "doc": "23",
+   "owner": "ufa-leadership"
   }
  ]
 }

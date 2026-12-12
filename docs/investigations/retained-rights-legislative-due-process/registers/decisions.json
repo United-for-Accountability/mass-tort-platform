@@ -66,8 +66,8 @@
    "title": "Whether held research should be kept in a private repository rather than this public repository",
    "owner": "candidate-and-ufa-leadership",
    "status": "decided",
-   "recommendation": "Decided 2026-12-12: unpublished campaign-governance research belongs in the private campaign repository; removed from this public PR. Earlier commit 620b6be remains in public history unless rewritten.",
-   "doc": "21",
+   "recommendation": "Decided 2026-12-12: unpublished campaign-governance drafts were removed from this public PR. Commit 620b6be and the full branch history are preserved; no history rewrite, force-push or branch deletion. A 2026-12-12 scan of 620b6be found no personal information, credentials or confidential material (only GitHub noreply commit addresses and the requester’s own public name). Revisit only if such material is identified.",
+   "doc": "23",
    "blocks": "none"
   },
   {
@@ -186,6 +186,24 @@
    "recommendation": "Maintain HOLD until DEC-01 is decided and claims are verified.",
    "doc": "23",
    "blocks": "merge"
+  },
+  {
+   "id": "DEC-21",
+   "title": "Prospective standard: unpublished campaign-directed research is developed in the private campaign repository, not pushed to UFA’s public repository",
+   "owner": "candidate-and-ufa-leadership",
+   "status": "decided",
+   "recommendation": "Adopted 2026-12-12. UFA receives campaign requests only as logged outside requests under IACR 03 and decides independently whether to research them.",
+   "doc": "23",
+   "blocks": "none"
+  },
+  {
+   "id": "DEC-22",
+   "title": "Preserve UFA’s institutional independence, including its ability to investigate and scrutinize a future Cordova administration",
+   "owner": "ufa-leadership",
+   "status": "decided",
+   "recommendation": "Affirmed 2026-12-12 by the candidate; consistent with IACR 03. No campaign recommendation binds UFA’s adoption decision (DEC-01).",
+   "doc": "23",
+   "blocks": "none"
   }
  ]
 }
