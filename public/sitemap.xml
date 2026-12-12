@@ -10,7 +10,7 @@
 
   <url>
     <loc>https://www.unitedforaccountability.org/cases</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
@@ -246,4 +246,31 @@
     <priority>0.6</priority>
   </url>
 
+  <url>
+    <loc>https://www.unitedforaccountability.org/cases/kelo-public-use</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.unitedforaccountability.org/cases/international-accountability-constitutional-rights</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.unitedforaccountability.org/cases/hoa-constitutional-accountability</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.unitedforaccountability.org/cases/homestead-security-income-conditioned-ownership</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

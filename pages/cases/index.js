@@ -111,6 +111,26 @@ export default function Cases() {
             href="/cases/constitutional"
             description="Litigating violations of 1st, 8th, 9th, and 14th Amendments, plus federal civil rights under 42 U.S.C. § 1983 & § 1985."
           />
+          <CaseCard
+            title="Territorial Equality and Equal Protection"
+            href="/cases/territorial-equal-protection"
+            description="A pre-litigation constitutional and statutory investigation into territorial classifications, fundamental rights, and equal access to federal programs. Examines Puerto Rico and every U.S. territory regardless of acquisition date. No complaint has been filed."
+          />
+          <CaseCard
+            title="International War Crimes Accountability, Constitutional Rights and Human Sovereignty"
+            href="/cases/international-accountability-constitutional-rights"
+            description="An independent legal research project on U.S. laws that limit international war crimes accountability, historical cooperation with international courts, and Ninth Amendment and sovereignty questions. Research only: no lawsuit has been filed or authorized."
+          />
+          <CaseCard
+            title="Homeowners Association Authority, Residential Property Rights and Constitutional Accountability"
+            href="/cases/hoa-constitutional-accountability"
+            description="Independent pre-litigation research into the sources and limits of HOA powers, constitutional safeguards and case-specific standing. No lawsuit has been filed."
+          />
+          <CaseCard
+            title="Homestead Security: Income-Conditioned Ownership of Paid-Off Homes"
+            href="/cases/homestead-security-income-conditioned-ownership"
+            description="Independent pre-litigation research into how property tax, insurance, dues, utility and repair obligations make staying in a paid-off home depend on continuing income, and what protections exist before those debts cost a person their home. No lawsuit has been filed."
+          />
         </div>
       </main>
 

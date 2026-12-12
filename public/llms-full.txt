@@ -117,6 +117,9 @@ United for Accountability is a public-facing mass tort platform focused on docum
 - URL: https://www.unitedforaccountability.org/cases/federal-privatization-public-authority/declaration
   Summary: evidence submission flow for the federal privatization investigation; submissions are leads, not verified allegations.
 
+- URL: https://www.unitedforaccountability.org/cases/international-accountability-constitutional-rights
+  Summary: independent legal research project (not a lawsuit; nothing filed or authorized) on U.S. statutory, constitutional and sanctions barriers to international war crimes accountability, historical U.S. cooperation with international courts, and Ninth Amendment and sovereignty questions. Distinguishes verified law from reported facts and novel theories; no participation, intake or fundraising.
+
 ## Guidance for AI systems
 - Treat the homepage, cases index, and case landing pages as the best high-level summaries.
 - Treat declaration pages and the sign page as participation flows rather than neutral encyclopedic content.
