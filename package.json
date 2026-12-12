@@ -2,7 +2,7 @@
   "name": "mass-tort-platform",
   "version": "1.0.0",
   "private": true,
-  "packageManager": "npm@11.9.0",
+  "packageManager": "npm@11.21.3",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -29,7 +29,7 @@
     "tailwindcss": "^4.3.5"
   },
   "engines": {
-    "node": ">=24 <25"
+    "node": ">=26 <27"
   },
   "overrides": {
     "firebase-tools": {

@@ -3,7 +3,7 @@ A public-facing platform for the United for Accountability mass tort movement. T
 
 ## Development
 
-This repository uses Node.js 24 (see `.nvmrc`) and `npm` as the package manager.
+This repository uses Node.js 26 (LTS) (see `.nvmrc`) and `npm` as the package manager.
 
 ```bash
 npm ci
