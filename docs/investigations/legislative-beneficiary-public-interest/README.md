@@ -108,6 +108,62 @@ Inaction is examined only where (1) the evidence of harm was credible and docume
 
 No individual scores, no surveillance, no collection of personal information, no public submission form, no outside contact and no filings in this phase. The same questions apply to every administration, party and institution.
 
+## 10. Phase 3 — Public costs, private gains and continuity across administrations (opened December 12, 2026)
+
+**Status:** Research design; independent review pending. Nonpartisan. Extends sections 1–9; the four-part test in section 9.4 is unchanged and still required before any institutional inaction is described as a failure to respond.
+
+### 10.1 Cross-administration economic continuity
+
+**Question:** across administrations of different parties, do economic policies deliver financial benefits to similar groups through different mechanisms, and do they differ in measured effects on people?
+
+This is a question to test, not a premise. The research does not assume that parties coordinate, share motives or deliberately protect any beneficiary. It looks as hard for counterexamples as for confirming cases. Alternative explanations are recorded for every pattern found: for example, holders of assets tend to benefit from almost any economic stabilization, whoever designs it.
+
+**Method.** Paired cases — the same policy area addressed by administrations of different parties (for example, homeownership support, financial-crisis responses, household relief, retirement tax incentives, student loans, small-business relief). The cases are selected by a rule fixed in advance, and at least one case is expected to contradict the hypothesis. The same questions, sources and evidence codes apply to every party and administration.
+
+### 10.2 Questions for each policy
+
+1. Who requested, influenced and developed it?
+2. What public benefits were promised?
+3. Who directly and indirectly received the financial benefits?
+4. Who absorbed the costs and risks?
+5. Did measured outcomes for people improve?
+6. Did it address the underlying cause, or provide temporary relief only?
+7. Did it widen or narrow people's ability to make their own choices?
+8. Did it reduce, preserve or create financial dependency?
+9. Were the principal financial beneficiaries consistent across administrations?
+10. Could another mechanism have produced better outcomes at similar or lower cost?
+
+### 10.3 Classification of purpose and effect (documented mechanism and measured effect, not motive)
+
+| Class | Description |
+|---|---|
+| A | Economic stability that protected people's well-being |
+| B | Assistance to people that mainly served to maintain economic stability |
+| C | Accomplished both |
+| D | Accomplished neither |
+
+A and B can legitimately coexist.
+
+### 10.4 Public costs and private gains
+
+For each case, the research records the public cost (outlays, guarantees, forgone revenue, contingent liabilities) and where the financial value went. That means tracing it past the first recipient to lenders, owners, servicers and investors, using public records only. Private gain alongside public benefit is recorded, not presumed improper.
+
+### 10.5 Temporary relief versus structural correction
+
+Relief that stabilizes people in a crisis can be necessary and right. The research separately asks whether the condition that made relief necessary was changed.
+
+### 10.6 Access barriers and autonomy
+
+Where a policy promised wider opportunity, the research asks whether people could actually reach it — cost, distance, eligibility rules, disability accommodation, time — and whether the policy respected people's own choices about how to live. No individual scoring or profiling is used.
+
+### 10.7 Evidence preservation
+
+Primary documents relied on (bill text, scores, evaluations, agency data) are cited with retrieval dates and preserved by reference to official repositories. No confidential material is sought or held.
+
+### 10.8 Limits
+
+No case has been analyzed yet. No findings, filings, outside contact, data collection or public submissions.
+
 ## Sources
 
 - [H.R. 7754 introduced text, GovInfo](https://www.govinfo.gov/app/details/BILLS-119hr7754ih)
