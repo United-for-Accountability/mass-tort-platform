@@ -1,0 +1,51 @@
+# 03 — Legislative representation, financial beneficiaries and intergenerational opportunity
+
+**Status:** Draft research expansion, December 12, 2026. No institutional adoption, accusation, or legal finding. The requesting stakeholder's position is opposition to age-only wage discounts and support for fair compensation and safe, voluntary, age-appropriate work. The inquiry remains independent of campaign positions.
+
+## A. Equal human representation and economic burden (proposed research principle)
+
+For each policy, examine the people represented in its design, its distributional benefits and burdens, its intended and unintended effects, and whether the people carrying the burden can meaningfully participate in the process. Measure changes in human well-being independently of employment counts, profits and aggregate output. Do not assume that congressional intent, an increase in a financial metric, or a lower wage alone establishes misconduct. Apply consistently across administrations and parties.
+
+Map the 1996 FLSA legislative history and the drafting, sponsors, testimony, amendments and documented advocacy concerning H.R. 11298 and alternatives. Identify whether affected young workers, including those without family support, were heard. Examine lawfully available lobbying disclosures, committee records and public submissions; distinguish documented influence, inferred relationships and unknowns. Review Fifth Amendment equal-protection questions, applicable age-discrimination statutes, legislative authority, standing and remedies with independent counsel; no constitutional violation presumed. Cross-reference [Legislative Beneficiaries and Public Interest Verification](../legislative-beneficiary-public-interest/README.md).
+
+## B. Who benefits from lowering youth labor costs?
+
+Historical CRS analysis describes hospitality-industry interest in youth wage exceptions and notes the 1996 provision lacked required training and DOL certification. Assess actual employment, training, retention and progression benefits since 1996 rather than equating a hiring incentive with a worker benefit. Ask which employers use the exception, why, and whether new hires or additional hours actually result; determine if official data allow the distinction.
+
+Pew's analysis of June–July 2026 federal employment data for ages 16–19 reports accommodation and food services 32.2%, retail 20.7%, recreation/arts/entertainment 7.8%, hospitals and health services 4.7%, construction 4.7%, management/administrative/waste services 4.5%, other industries 25.4%. The first two together employ 52.9% of the measured teen workforce. These are sector employment shares, not exception usage or evidence of wrongdoing. Separate minors from 18–19-year-olds, seasonality from year-round work, and coverage from actual pay.
+
+Compare independent businesses, startups, franchisees/franchisors, private chains and publicly traded enterprises; distinguish ultimate beneficial ownership, institutional shareholders, workers, customers and taxpayers. Trace wage-cost savings to hiring, training, prices, margins, executive compensation, distributions, reinvestment and other uses where data support attribution. Examine whether firms that choose age-neutral compensation face a measurable competitive disadvantage. Do not presume corporations use the exception more than small firms or that new firms never use it.
+
+Illustrative final H.R. 11298 wage gap of $10.34/hour, assuming otherwise identical eligible employment, 20 hours/week for 12 weeks, and no higher applicable wage: $2,481.60 per worker; $24,816 for ten; $248,160 for 100; $2,481,600 for 1,000. Savings scale mechanically in this hypothetical, not a prediction or actual corporate result. Distinguish lower expense and possible higher profit from new revenue, new productive output or improved services. Net effects depend on hours, substitution, prices, demand, productivity, turnover and compliance.
+
+## C. Customer prices, tipping and public cost shifting
+
+Assess sector-specific customer prices and affordability, wage shares, operating costs (including rents, insurance, financing, supplier prices, franchise fees and taxes), margins, tips and owner distributions using available data. Do not equate expensive services with high margins or assume all employers take tip credits. Compare full employer-funded minimum wages plus tips with lawful tip-credit arrangements, including employer make-up obligations, state differences and any intersection with youth exceptions after counsel review. Track tip pooling and retention rules, actual worker take-home pay, unpredictable hours, meal and transportation costs. Test whether lower employer compensation transfers costs to customers through tips, families, charities or taxpayer-funded support. Distinguish gross transfers from net fiscal effects; do not double count tips.
+
+California provides a comparison: ordinary minimum wage does not distinguish adults and minors; the limited learner exception is experience-based and age-neutral (85% of minimum rounded to nearest nickel during first 160 qualifying hours), and tips cannot offset the state's minimum wage. Verify local/sector rules and control for economic and demographic differences before causal inference.
+
+## D. Age-based economic burdens and intergenerational productive capacity
+
+Build illustrative budgets for young people with and without reliable support, using region, age, actual hours, gross and net income, schooling, dependents and housing circumstances. Separate minors, young adults, foster-care transitions, emancipated youth, young parents, homelessness and orphanhood; no assumption that every young worker falls into any category. Measure food, healthcare, clothing, rent, deposits, application fees, utilities, transportation, vehicle purchase/financing, insurance, tuition/fees/materials, childcare, savings and emergency costs. Examine age and driving experience in insurance pricing using regulator-approved rating methods and risk evidence, not blanket accusations; compare credit history, income, cosigner access and other barriers to credit or rentals. Do not imply that all young people pay higher rents, car prices or tuition solely because of age.
+
+Investigate interaction of short/inconsistent shifts, low earnings, food or transport constraints, declined extra hours and future earning opportunities, building on [reported worker experience](02-reported-worker-experience.md). Distinguish worker preferences from involuntary underemployment. Evaluate cumulative financial feedback: time to financial independence, education completion, savings, debt, housing stability, ability to leave unsafe environments, entrepreneurship, creative work, innovation and domestic productive capacity. Treat lost future innovation as a hypothesis, not a measured amount; identify proxy measures and sensitivity bounds. Compare opportunity costs of inaction as well as reform. Cross-reference the cumulative human extraction and financial feedback and human well-being/individual prosperity concepts as stakeholder-proposed analytical lenses, not adopted UFA rules.
+
+## E. Alternatives and monitoring
+
+Compare H.R. 11298 section 2(c), which preserves the youth discount at higher nominal rates, with H.R. 8555 section 7 and S. 4981 (Living Wage For All Act), which phase youth rates toward parity and provide for repeal of the exception. Neither is enacted as of the research date; verify versions and status before use. Model repeal with transition schedules, age-neutral pay, paid training/apprenticeships, time-limited employer hiring assistance with safeguards, transportation and education support, small-business operating cost relief, access to affordable productive capital and technology. Quantify costs, funding, take-up, displacement, hours, job access and distributional effects; preserve child labor safety and schooling protections. Do not shift young people into unpaid or unsafe work.
+
+Baseline and monitor hourly and monthly earnings, purchasing power, job access, hours, safety, training received, retention, educational progress, business survival and creation, prices, profits, ownership distribution, public assistance, savings, housing/food stability and well-being. Independently evaluate results and publish limitations and dissent. Propose lawful adjustment/review mechanisms where evidence shows preventable harm, including unintended harm of reforms. No presumption that employment counts or GDP alone measure human welfare.
+
+## F. Evidence sources and gates
+
+- DOL youth wage: https://www.dol.gov/agencies/whd/fact-sheets/32-minimum-wage-youth
+- Historical CRS (2001): https://www.everycrsreport.com/reports/RL30690.html
+- GovInfo H.R. 11298 introduced: https://www.govinfo.gov/content/pkg/BILLS-119hr11298ih/html/BILLS-119hr11298ih.htm
+- GovInfo H.R. 8555 introduced: https://www.govinfo.gov/content/pkg/BILLS-119hr8555ih/html/BILLS-119hr8555ih.htm
+- GovInfo S. 4981 introduced: https://www.govinfo.gov/content/pkg/BILLS-119s4981is/xhtml/BILLS-119s4981is.html
+- Pew sector data: https://www.pewresearch.org/chart/hospitality-and-retail-sectors-are-still-the-largest-sources-of-teen-summer-jobs/
+- Pew methods: https://www.pewresearch.org/short-reads/2026/08/19/after-a-long-fade-is-teen-summer-employment-in-the-us-rebounding/
+- DOL tip credits: https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-flsa
+- California wage FAQ: https://www.dir.ca.gov/dlse/faq_minimumwage.htm
+
+Planned data collection (not yet performed): BLS CPS, CES, QCEW, CEX and price series, Census ACS and business dynamics/business formation, SEC filings, state insurance regulators and approved filings, NCES education costs, HUD housing measures, HHS youth/foster care data, DOL WHD enforcement and Congress records. Assess disclosure limitations, data linkage feasibility and uncertainty; aggregate or de-identify. No outreach, minor data collection, public intake, FOIA filing, external contact, complaint, referral, paid service or deployment authorized. Independent legal/economic/safeguarding review pending. Official campaign statement belongs to the campaign, not the UFA evidence record; any later source reference must be identified as stakeholder advocacy.
