@@ -52,9 +52,11 @@ Congress.gov and GovInfo (bill text, versions, committee records); Lobbying Disc
 Two bills are pending in the House Committee on Financial Services:
 
 - **H.R. 7754, Take Your Rate Act of 2026** (introduced March 3, 2026). Requires HUD and FHFA to jointly study whether federally backed mortgages could be made portable and report within 180 days, including the budget impact, safety-and-soundness effects, how many borrowers would benefit, risks and benefits to taxpayers and financial markets, and dissenting views. Its definition covers any 1–4 unit federally backed loan, including loans bought by Fannie Mae and Freddie Mac. Verified from the introduced text on GovInfo.
-- **H.R. 10028, Making Ownership Viable for Everyone Act** (introduced August 3, 2026). Reported to require Fannie Mae and Freddie Mac to begin buying and securitizing portable mortgages within 180 days, where the lender permits a borrower to move the rate, terms and balance to a new home within 90 days of selling. Official text not yet retrieved; summary from secondary sources.
+- **H.R. 10028, Making Ownership Viable for Everyone Act (MOVE Act)** (introduced August 3, 2026). Requires Fannie Mae and Freddie Mac, within 180 days of enactment, to begin buying and securitizing conventional mortgages under which the borrower is "permitted by mortgagee" to transfer the rate, terms and balance to a new property within 90 days of selling the original one. The text contains no owner-occupancy limit and no fee limit, and lists no cosponsors. Verified from the introduced text on GovInfo (December 12, 2026).
 
-Research questions under examination: whether eligibility is limited to owner-occupied primary homes (neither bill appears to say so); whether fees could absorb the borrower's benefit (neither bill limits fees); whether pricing mortgage-backed securities that contain portable loans raises rates for new, often first-time, borrowers; and how much risk shifts to the taxpayer-supported enterprises. In Canada and the United Kingdom, porting is a conditional, lender-controlled feature of short fixed terms, and UK ombudsman decisions show recurring disputes when ports are refused. Research by FHFA staff (Working Paper 24-03) and the Federal Reserve (FEDS 2024-088) documents the "lock-in" problem these bills address and its limits.
+Congress.gov lists no action on either bill beyond referral to committee. Live status should be rechecked before any public statement.
+
+Research questions under examination: whether eligibility is limited to owner-occupied primary homes (H.R. 10028's text does not); whether fees could absorb the borrower's benefit (H.R. 10028's text does not); whether pricing mortgage-backed securities that contain portable loans raises rates for new, often first-time, borrowers; and how much risk shifts to the taxpayer-supported enterprises. In Canada and the United Kingdom, porting is a conditional, lender-controlled feature of short fixed terms, and UK ombudsman decisions show recurring disputes when ports are refused. Research by FHFA staff (Working Paper 24-03) and the Federal Reserve (FEDS 2024-088) documents the "lock-in" problem these bills address and its limits.
 
 **No finding is made.** The scenarios under study range from broad homeowner benefit to capture by fees and market pricing, and the outcome depends on design details not yet written.
 
@@ -74,9 +76,42 @@ Research priority: map whistleblower protections for agency staff, contractors a
 - Methods to be reviewed by evaluators with differing political views.
 - The same questions apply to every party, administration, sponsor, company and advocacy organization.
 
+## 9. Phase 2 — Verifying promised versus actual outcomes (opened December 12, 2026)
+
+**Status:** Draft methodology; independent review pending. Extends sections 1–8; does not replace them.
+
+### 9.1 What is examined
+
+| Focus | Question | Public evidence |
+|---|---|---|
+| Governmental action and material beneficiaries | Which identifiable groups gained or lost materially from a government action? | Program data, contract and grant data, market data, the evidence codes in section 2 |
+| Institutional responsibility | Which institution had the legal authority and duty to address the identified problem? | Statutes, delegations, agency mission statements, appropriations |
+| Promised versus actual outcomes | What did officials or sponsors say an action would achieve, what was measured beforehand, and what happened? | Official statements, committee reports, evaluations by GAO and inspectors general |
+| Response to credible evidence of preventable harm | When credible evidence of preventable harm reached a responsible institution, what did it do, and when? | Public reports, hearing records, published correspondence, responses to oversight |
+| Independent scrutiny | Was the outcome evaluated by a body independent of the one responsible? | GAO, IG, academic and independent evaluations |
+| Public transparency | Could affected people see the outcome data? | Publication of data and methods |
+| Lawful correction | Was the action corrected, and through which lawful mechanism? | Section 6 |
+
+### 9.2 Measurement is not improvement
+
+A published indicator, dashboard or report does not show that conditions improved. A statistical improvement is not treated as an improvement in people's lives until it has been checked for changed definitions, excluded populations, averages hiding local hardship, short-term gains hiding long-term harm, hardship displaced to other communities, and gains concentrated among few beneficiaries.
+
+### 9.3 Outcome classes (diagnostic only)
+
+For an action examined, outcomes for affected people and for the financial institutions involved are classified separately: both improved; institutions improved while people's conditions worsened; people improved while institutions came under strain; both worsened; or undetermined. These are research classifications. They are not findings of misconduct and do not by themselves call for any particular remedy.
+
+### 9.4 "Failure to respond" — standard of care for this research
+
+Inaction is examined only where (1) the evidence of harm was credible and documented, (2) it reached an institution with legal authority to act, (3) the harm was preventable with lawful means available, and (4) a reasonable period passed. Each element must be documented. Policy disagreement is not failure to respond.
+
+### 9.5 Safeguards
+
+No individual scores, no surveillance, no collection of personal information, no public submission form, no outside contact and no filings in this phase. The same questions apply to every administration, party and institution.
+
 ## Sources
 
 - [H.R. 7754 introduced text, GovInfo](https://www.govinfo.gov/app/details/BILLS-119hr7754ih)
+- [H.R. 10028 introduced text, GovInfo](https://www.govinfo.gov/content/pkg/BILLS-119hr10028ih/html/BILLS-119hr10028ih.htm)
 - [FHFA Working Paper 24-03, The Lock-In Effect of Rising Mortgage Rates](https://www.fhfa.gov/research/papers/wp2403)
 - [Federal Reserve FEDS 2024-088 (revised)](https://www.federalreserve.gov/econres/feds/files/2024088r1pap.pdf)
 - [31 U.S.C. § 717](https://www.law.cornell.edu/uscode/text/31/717)
