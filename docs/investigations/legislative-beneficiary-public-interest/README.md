@@ -164,6 +164,53 @@ Primary documents relied on (bill text, scores, evaluations, agency data) are ci
 
 No case has been analyzed yet. No findings, filings, outside contact, data collection or public submissions.
 
+## 11. Phase 4 — Institutional continuity and the first housing cases (December 12, 2026)
+
+**Status:** Preliminary findings; independent review pending. Nonpartisan. The four-part test in section 9.4 is unchanged.
+
+### 11.1 What happens when public outcome measurement is discontinued
+
+New Zealand provides a documented case. A 2020 law required governments to state the wellbeing objectives guiding each Budget and required Treasury to report on wellbeing at least every four years. The Public Finance Amendment Act 2026 repealed both, effective July 1, 2026. Treasury's 2025 impact statement cited an assessment that wellbeing budgeting had made no appreciable practical difference to major budget decisions. Before that, the Parliamentary Commissioner for the Environment (2021) had found little evidence of change in budget decisions.
+
+Lessons for independent research:
+
+- A reporting requirement without measurable objectives and independent verification may change little, and it is easy to remove.
+- Statistical infrastructure can outlast the policy framework that used it.
+- What matters for accountability is that the public can see when a measurement is stopped, why, and whether past data and methods stay available.
+
+In the United States, the relevant protections are statutory statistical responsibilities (the 2018 Evidence Act and OMB's 2024 "Trust Regulation," 5 CFR part 1321), legislative-branch auditing (GAO), federal records law, and public performance reporting (GPRA, the GPRA Modernization Act of 2010 and the Federal Agency Performance Act of 2024). The Supreme Court's June 29, 2026 decision in *Trump v. Slaughter* removed for-cause protection for FTC commissioners and overruled *Humphrey's Executor*. That makes transparency- and statute-based protections more important than removal protections for continuity.
+
+### 11.2 Housing policy across administrations — first cases
+
+| Case | Administrations | Promised | Documented result | Who received financial benefit |
+|---|---|---|---|---|
+| First-Time Homebuyer Credit (2008–10) | Both parties (enacted 2008; expanded 2009) | Stimulate purchases, stabilize market | Peer-reviewed study: sales up about 9.8%, small price effects, faster entry into ownership; demand pulled forward | First-time buyers; sellers of existing homes |
+| Home Affordable Modification Program (2009–) | Statute 2008; program 2009 | Help 3–4 million homeowners avoid foreclosure | 969,081 homeowners in permanent modifications by mid-2016 (SIGTARP) | Modified borrowers; servicers (incentive payments); investors where loss was reduced |
+| Emergency Rental Assistance (2020–21) | Both parties (Dec 2020 and Mar 2021 laws) | Prevent pandemic evictions | Treasury evaluation: aid went overwhelmingly to renters most vulnerable to eviction; research links it to housing-stability and mental-health benefits | Tenants (stayed housed); landlords (arrears paid) |
+| Mortgage interest deduction | Long-standing | Promote homeownership | Danish quasi-experimental evidence: no effect on whether people own, larger homes and more debt; U.S. evidence mixed | Owners who itemize; lenders; sellers through capitalization (contested) |
+
+**What this does and does not show.** All three crisis programs were temporary relief; none changed housing supply. Emergency Rental Assistance is a counterexample to the idea that assistance mainly serves existing asset owners. The HAMP case shows a large documented gap between promised and actual outcomes. **No conclusion about cross-administration continuity is drawn.** Four cases are not enough, and supply-side and housing-finance cases have not yet been examined. The evidence here is about outcomes and financial flows. It says nothing about anyone's intent or influence.
+
+## 12. Phase 4 — Do federal agencies achieve their statutory purposes?
+
+**Question:** do federal agencies deliver the human outcomes their statutes describe, and how do they respond to documented failures?
+
+**Existing public record to use.** Agency strategic plans, performance reports and priority goals (GPRA, the 2010 Modernization Act, Performance.gov); strategic reviews under the Federal Agency Performance Act of 2024, which ties federal priority goals to specific budget contents; Evidence Act learning agendas and evaluations; GAO and inspector-general reports. GAO's manager surveys found no improvement in the use of performance information between 2013 and 2017, and an increase in 2020.
+
+**Method.**
+
+1. Record each agency's statutory mission and the people it names.
+2. Separate outputs (actions taken) from outcomes (conditions of the people served).
+3. Compare promised and reported results.
+4. Note documented failures and the agency's response.
+5. Apply the section 9.4 test before describing any inaction as a failure to respond.
+
+**Causes are classified before conclusions.** A missed objective is examined for inadequate funding, statutory limits, ineffective policy, administrative barriers, external conditions, misconduct or poor coordination. The research does not treat a deteriorating indicator as grounds to eliminate an agency, cut funding or dismiss staff.
+
+**Legal context.** Executive departments, multi-member commissions, the Federal Reserve, legislative-branch agencies and statistical agencies have different legal relationships to the President. Those relationships were changed in part by *Trump v. Slaughter*. Findings must state which category an agency is in.
+
+**Status:** method only; no agency has been assessed.
+
 ## Sources
 
 - [H.R. 7754 introduced text, GovInfo](https://www.govinfo.gov/app/details/BILLS-119hr7754ih)
@@ -172,6 +219,14 @@ No case has been analyzed yet. No findings, filings, outside contact, data colle
 - [Federal Reserve FEDS 2024-088 (revised)](https://www.federalreserve.gov/econres/feds/files/2024088r1pap.pdf)
 - [31 U.S.C. § 717](https://www.law.cornell.edu/uscode/text/31/717)
 - [FinCEN interim final rule, 90 FR 13688 (Mar. 26, 2025)](https://www.federalregister.gov/documents/2025/03/26/2025-05199/beneficial-ownership-information-reporting-requirement-revision-and-deadline-extension)
+- [NZ Treasury, Regulatory Impact Statement: Public Finance Amendment Bill (Jan 2025)](https://www.treasury.govt.nz/sites/default/files/2025-05/ris-tsy-pfab-jan25.pdf)
+- [Public Finance Amendment Act 2026 (NZ)](https://legislation.govt.nz/act/public/2026/9/en/latest/)
+- [Berger, Turner & Zwick, Stimulating Housing Markets (Journal of Finance, 2020)](https://scholars.duke.edu/publication/1398802)
+- [SIGTARP special report, October 26, 2016](https://www.oversight.gov/sites/default/files/oig-reports/October_26_2016_Special_Report.pdf)
+- [Treasury ERA research and evaluation](https://home.treasury.gov/policy-issues/coronavirus/assistance-for-state-local-and-tribal-governments/emergency-rental-assistance-program/reporting/research-and-evaluation)
+- [Gruber, Jensen & Kleven, AEJ: Economic Policy (2021)](https://www.aeaweb.org/doi/10.1257/pol.20170366)
+- [Federal Agency Performance Act of 2024, P.L. 118-190](https://www.govinfo.gov/app/details/PLAW-118publ190)
+- [GAO-22-103910](https://www.gao.gov/products/gao-22-103910)
 - [PACE Doc. 14075, Transparency and openness in European institutions (2016)](https://pace.coe.int/files/22797/html)
 - [CMHC Portability](https://www.cmhc-schl.gc.ca/en/finance-and-investing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/cmhc-portability)
 - [Financial Ombudsman Service, early repayment charges guidance](https://www.financial-ombudsman.org.uk/businesses/complaints-deal/mortgages/early-repayment-charges)
