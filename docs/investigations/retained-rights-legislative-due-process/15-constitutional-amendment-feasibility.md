@@ -12,18 +12,18 @@
 | Constitutional reliance or transition right against Congress | **No** | Would require amendment |
 | A judicially recognized Ninth Amendment right to livelihood | Only if the Court changes doctrine | No current recognition (CLM-03) |
 | A national popular authorization mechanism with legal effect | **No** | No federal initiative or referendum (CLM-23) |
-| Transition protections in specific laws | **Yes**, by ordinary statute | [14](14-proposed-legislative-outline.md) |
+| Transition protections in specific laws | **Yes**, by ordinary statute | [06](06-legislative-due-process-framework.md) |
 
 ## 2. Article V procedures
 
-Proposal by two-thirds of both Houses, or by a convention called on the application of two-thirds of state legislatures. Ratification by three-quarters of the states, by legislatures or conventions. **The Majority Public Authorization Standard does not replace or shortcut Article V.** A national majority of verified adults would have no legal effect on ratification.
+Proposal by two-thirds of both Houses, or by a convention called on the application of two-thirds of state legislatures. Ratification by three-quarters of the states, by legislatures or conventions. **No majority-authorization proposal, including the campaign's proposed standard, replaces or shortcuts Article V.** A national majority of verified adults would have no legal effect on ratification.
 
 ## 3. Considerations
 
 | Factor | Assessment |
 | --- | --- |
 | Existing interpretations | Courts are unlikely to recognize these rights without textual change |
-| Statutory alternatives | Most practical goals are achievable by statute ([14](14-proposed-legislative-outline.md)) |
+| Statutory alternatives | Most practical goals are achievable by statute ([06](06-legislative-due-process-framework.md) §3) |
 | Federalism | A national economic-liberty amendment would expand federal judicial review of state laws; states may resist. State constitutional amendments are a lower-cost path |
 | Separation of powers | A judicially enforceable legislative-process right would move power from Congress to courts |
 | Minority rights | Could strengthen protection for small economic minorities; could also be used by powerful incumbents to resist health and safety rules |

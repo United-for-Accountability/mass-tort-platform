@@ -75,8 +75,8 @@ No reading has produced a Supreme Court holding that the Ninth Amendment indepen
 
 The central tension is permanent. Democratic majorities make law, and constitutional rights limit majorities. *Barnette* (CASE-47): fundamental rights "may not be submitted to vote; they depend on the outcome of no elections." This principle cuts **both** ways for the initiative:
 
-- It supports the safeguard that no majority authorization can extinguish an individual's rights ([10](10-individual-and-minority-rights-safeguards.md)).
-- It also means a majority's support cannot **create** a constitutional right ([08](08-majority-public-authorization-standard.md) §6).
+- It supports the principle that no majority authorization can extinguish an individual's rights.
+- It also means a majority's support cannot **create** a constitutional right. This applies to any majority-authorization proposal, including the Cordova 2028 campaign's proposed standard, which UFA treats as an outside document ([21](21-cross-initiative-integration-map.md) §3).
 
 ## 10. Research gaps
 

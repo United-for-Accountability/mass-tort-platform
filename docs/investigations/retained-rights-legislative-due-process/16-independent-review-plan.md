@@ -14,14 +14,13 @@ Evidence before agreement · Human outcomes before policy loyalty · Independent
 | --- | --- | --- |
 | Constitutional scholar, originalist or Ninth Amendment specialist | [02](02-constitutional-research-memorandum.md), [03](03-historical-research-memorandum.md) | Test historical claims |
 | Constitutional scholar skeptical of unenumerated-rights claims | Same | Required dissenting perspective |
-| Civil liberties attorney | [08](08-majority-public-authorization-standard.md), [10](10-individual-and-minority-rights-safeguards.md), [11](11-privacy-and-security-architecture.md) | Minority rights; associational privacy |
-| Administrative law specialist | [06](06-legislative-due-process-framework.md), [14](14-proposed-legislative-outline.md) | APA, RFA, UMRA, chamber rules |
-| Legislative counsel experience (former House or Senate) | [14](14-proposed-legislative-outline.md) | Feasibility of rules provisions |
+| Civil liberties attorney | [02](02-constitutional-research-memorandum.md), [05](05-adverse-authority-and-counterargument-register.md) | Accuracy of rights framing |
+| Administrative law specialist | [06](06-legislative-due-process-framework.md) | APA, RFA, UMRA, chamber rules |
+| Legislative counsel experience (former House or Senate) | [06](06-legislative-due-process-framework.md) §§3–5 | Feasibility of rules provisions |
 | Labor and development economist | [07](07-human-reliance-and-human-time-framework.md), [12](12-hemp-case-study.md) | Measures; projected vs. confirmed losses |
 | Public-health expert in cannabinoids | [12](12-hemp-case-study.md) | Evidence supporting restrictions |
-| Demographer | [09](09-population-denominator-methodology.md) | Denominator and uncertainty |
-| Privacy engineer and cryptographer | [11](11-privacy-and-security-architecture.md) | Credential and nullifier design |
-| Election and campaign-finance counsel | [08](08-majority-public-authorization-standard.md), DEC-01, DEC-16 | FECA; foreign-national participation; UFA–campaign separation |
+| Privacy engineer | Existing UFA declaration forms (DEC-13) | Separate privacy assessment |
+| Election and campaign-finance counsel | [23](23-ufa-independent-adoption-record.md), DEC-01 | UFA–campaign separation |
 | Representatives of affected populations (small farmers, retail workers, people with disabilities, incarcerated people's advocates, territorial residents) | All public-facing materials | Human-outcome perspective |
 
 ## 3. Conflict-of-interest rules

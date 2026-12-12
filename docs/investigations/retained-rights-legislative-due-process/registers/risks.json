@@ -20,35 +20,35 @@
    "title": "A majority threshold is mistaken for the source of rights or for legal authority",
    "likelihood": "medium",
    "severity": "high",
-   "mitigation": "Mandatory disclaimers; safeguards MS-1 to MS-12",
-   "doc": "10",
-   "owner": "research-lead"
+   "mitigation": "Mandatory disclaimers; safeguards MS-1 to MS-12 (transferred to the campaign repository)",
+   "doc": "21",
+   "owner": "campaign"
   },
   {
    "id": "RSK-03",
    "title": "The threshold is falsely declared met because of denominator error or invalid submissions",
    "likelihood": "low",
    "severity": "high",
-   "mitigation": "Conservative certification; independent audit and demographer",
-   "doc": "08",
-   "owner": "research-lead"
+   "mitigation": "Conservative certification; independent audit and demographer (transferred to the campaign repository)",
+   "doc": "21",
+   "owner": "campaign"
   },
   {
    "id": "RSK-04",
    "title": "Pressure to lower the threshold when it proves hard to reach",
    "likelihood": "medium",
    "severity": "medium",
-   "mitigation": "Written rule; any modification requires separate documented approval",
-   "doc": "08",
-   "owner": "candidate"
+   "mitigation": "Written rule; any modification requires separate documented approval (transferred to the campaign repository)",
+   "doc": "21",
+   "owner": "campaign"
   },
   {
    "id": "RSK-05",
    "title": "Creation or expansion of a centralized political-identity database, including through existing forms",
    "likelihood": "medium",
    "severity": "high",
-   "mitigation": "Split verifier and ledger; no integration with existing forms; DEC-13 review",
-   "doc": "11",
+   "mitigation": "Separate privacy assessment of existing forms (DEC-13); no connection to any authorization system",
+   "doc": "18",
    "owner": "research-lead"
   },
   {
@@ -56,26 +56,26 @@
    "title": "Coercion or retaliation against participants",
    "likelihood": "low",
    "severity": "high",
-   "mitigation": "Private participation; withdrawal; no third-party visibility",
-   "doc": "11",
-   "owner": "research-lead"
+   "mitigation": "Private participation; withdrawal; no third-party visibility (transferred to the campaign repository)",
+   "doc": "21",
+   "owner": "campaign"
   },
   {
    "id": "RSK-07",
    "title": "Exclusion of people without internet, ID, fixed address or full access, who remain in the denominator",
    "likelihood": "high",
    "severity": "medium",
-   "mitigation": "Offline and assisted channels; accessibility review",
-   "doc": "09",
-   "owner": "research-lead"
+   "mitigation": "Offline and assisted channels; accessibility review (transferred to the campaign repository)",
+   "doc": "21",
+   "owner": "campaign"
   },
   {
    "id": "RSK-08",
    "title": "Campaign-finance or tax-status problems from campaign direction of UFA research or shared resources",
    "likelihood": "medium",
    "severity": "high",
-   "mitigation": "DEC-01; counsel review; independence framework",
-   "doc": "18",
+   "mitigation": "Campaign governance moved out of UFA; UFA adoption decided independently (DEC-01)",
+   "doc": "23",
    "owner": "candidate-and-ufa-leadership"
   },
   {
@@ -83,7 +83,7 @@
    "title": "Held research becomes public through the public repository before review",
    "likelihood": "high",
    "severity": "medium",
-   "mitigation": "Visibility notice; DEC-07; no names, personal data or accusations",
+   "mitigation": "Campaign-governance drafts removed from this public PR (DEC-07); consider rewriting branch history to remove commit 620b6be",
    "doc": "01",
    "owner": "research-lead"
   },
@@ -128,7 +128,7 @@
    "title": "Hemp study diverges from the unlocated creator-credit article",
    "likelihood": "high",
    "severity": "low",
-   "mitigation": "DEC-14 reconciliation before publication",
+   "mitigation": "Reconcile with the published campaign article without changing it (DEC-14)",
    "doc": "12",
    "owner": "research-lead"
   },
@@ -164,9 +164,9 @@
    "title": "Foreign-national participation issues in a campaign-run authorization",
    "likelihood": "low",
    "severity": "medium",
-   "mitigation": "Counsel review (DEC-16)",
-   "doc": "09",
-   "owner": "candidate"
+   "mitigation": "Counsel review (DEC-16) (transferred to the campaign repository)",
+   "doc": "21",
+   "owner": "campaign"
   }
  ]
 }

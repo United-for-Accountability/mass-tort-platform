@@ -6,54 +6,47 @@
 
 | Location | Found? | Notes |
 | --- | --- | --- |
-| This repository, `docs/investigations/` | Yes | Five existing research folders: federal privatization, HOA constitutional accountability, homestead security, international accountability (IACR), territorial equality |
+| This repository, `docs/investigations/` | Yes | Existing folders: federal privatization, HOA constitutional accountability, homestead security, international accountability (IACR), territorial equality |
 | This repository, `pages/cases/` | Yes | Public docket pages, several with declaration forms |
-| Cordova 2028 repository | **Not accessible** in this session | Referenced by IACR (EO 2029-01). Integration items for the campaign repository are listed in §4 for later action |
-| Registries named in the directive (Legislative Market Capture; Government-Induced Economic Reliance; Irrecoverable Human Time; National Productive Creation; National Financial Structures; Cumulative Human Extraction; Human well-being measurement) | **Not found** in this repository | Presumed to live in the Cordova 2028 repository or elsewhere (UQ-X1). This initiative defines working versions of the reliance and human-time standards in [07](07-human-reliance-and-human-time-framework.md), to be reconciled, not duplicated |
-| Hemp creator-credit article | **Not found** | DEC-14 |
+| Cordova 2028 repository (private) | Exists (confirmed by the candidate); **not accessible** to this session's credentials | Holds the campaign-governance materials and the published creator-credit article |
+| Campaign research registries named in the directive (Legislative Market Capture; Government-Induced Economic Reliance; Irrecoverable Human Time; and others) | Not in this repository | Presumed to be in the campaign repository. [07](07-human-reliance-and-human-time-framework.md) defines UFA's own independent measures; any alignment is a UFA decision |
 
-## 2. Integration with United for Accountability materials in this repository
+## 2. Integration with United for Accountability materials
 
 | Existing initiative | Relationship | Conflict? | Action |
 | --- | --- | --- | --- |
-| IACR — PSCLRI review trigger and majority threshold ([IACR 24](../international-accountability-constitutional-rights/24-psclri-framework.md), [IACR 25](../international-accountability-constitutional-rights/25-majority-threshold-and-denominator.md)) | Same majority-of-population rule | Definitions consistent (Option A, territories included); purposes differ | DEC-04: shared denominator and verification design |
-| IACR — Ninth Amendment memo ([IACR 21](../international-accountability-constitutional-rights/21-ninth-amendment-retained-rights.md)) | Same conclusion: rule of construction, not a source of rights | No | Cite; do not duplicate |
-| IACR — privacy architecture and minority pathways ([IACR 26](../international-accountability-constitutional-rights/26-privacy-preserving-participation-architecture.md), [IACR 27](../international-accountability-constitutional-rights/27-minority-rights-and-alternative-pathways.md)) | Baseline for [11](11-privacy-and-security-architecture.md) and [10](10-individual-and-minority-rights-safeguards.md) | No | Extended, not replaced |
-| IACR — independence framework ([IACR 03](../international-accountability-constitutional-rights/03-institutional-independence-framework.md)) | Governs UFA research direction | **Yes** — campaign-directed research | DEC-01 |
-| IACR — cross-repository consistency register ([IACR 54](../international-accountability-constitutional-rights/54-cross-repository-consistency-register.md)) | Already flags home page, FTCA and People's Last Resort majority language | Same issues | No duplicate entries; this initiative adds the data-collection finding (CLM-36) |
-| FTCA consent challenge and People's Last Resort declaration pages | Existing "adult-majority activation" theories with identity-linked collection | **Yes** with [11](11-privacy-and-security-architecture.md) | DEC-13; no integration |
-| Homestead Security ([README](../homestead-security-income-conditioned-ownership/README.md)) | Shares human-time and reliance concerns (paid-off homes; fixed incomes) | No | Candidate application of [07](07-human-reliance-and-human-time-framework.md) |
-| HOA constitutional accountability ([README](../hoa-constitutional-accountability/README.md)) | Private governance imposing costs; state action questions | No | Comparative reference for housing sector ([13](13-comparative-industry-research-plan.md)) |
-| Federal privatization public authority ([folder](../federal-privatization-public-authority/README.md)) | Public authority and accountability; Ninth Amendment described accurately as not a cause of action | No | Consistent framing |
-| Territorial equality ([folder](../territorial-equality/01-case-framework.md)) | Territories in denominator | No | [09](09-population-denominator-methodology.md) includes territories |
-| *Kelo* public-use docket | Takings and farmland; reliance of landowners | No | Takings analysis in [05](05-adverse-authority-and-counterargument-register.md) complements it |
+| IACR — PSCLRI review trigger and denominator options ([IACR 24](../international-accountability-constitutional-rights/24-psclri-framework.md), [IACR 25](../international-accountability-constitutional-rights/25-majority-threshold-and-denominator.md)) | UFA's own majority-of-population review trigger | Not with this research. The campaign's denominator scope (states, DC, territories, incarcerated adults) is consistent with IACR 25's recommended Option A | DEC-04: UFA decides its own definition independently |
+| IACR — Ninth Amendment memo ([IACR 21](../international-accountability-constitutional-rights/21-ninth-amendment-retained-rights.md)) | Same conclusion: rule of construction | No | Cite; do not duplicate |
+| IACR — independence framework ([IACR 03](../international-accountability-constitutional-rights/03-institutional-independence-framework.md)) | Governs research direction | Resolved by separation; adoption pending | [23](23-ufa-independent-adoption-record.md) |
+| IACR — consistency register ([IACR 54](../international-accountability-constitutional-rights/54-cross-repository-consistency-register.md)) | Already flags home page, FTCA and People's Last Resort majority language | Same issues | This research adds the data-collection finding (CLM-36) |
+| FTCA consent challenge and People's Last Resort declaration pages | Collect identifying information with majority-threshold attestations | Privacy concern | DEC-13: separate privacy assessment; no connection to any authorization system |
+| Homestead Security ([README](../homestead-security-income-conditioned-ownership/README.md)) | Shares reliance and human-time concerns | No | Candidate application of [07](07-human-reliance-and-human-time-framework.md) |
+| HOA constitutional accountability ([README](../hoa-constitutional-accountability/README.md)) | Private governance imposing costs | No | Housing comparison in [13](13-comparative-industry-research-plan.md) |
+| Federal privatization public authority ([README](../federal-privatization-public-authority/README.md)) | Describes the Ninth Amendment accurately as not a cause of action | No | Consistent framing |
+| Territorial equality ([framework](../territorial-equality/01-case-framework.md)) | Territories included in population questions | No | Consistent |
+| *Kelo* public-use docket | Takings and reliance of landowners | No | Complements [05](05-adverse-authority-and-counterargument-register.md) |
 
-## 3. Cross-cutting registration of the Majority Public Authorization Standard
+## 3. Separation from campaign governance (2026-12-12)
 
-The standard is registered as a **cross-cutting requirement for all future collective Ninth Amendment initiatives**, not a hemp-specific rule. Proposed canonical location once DEC-01 and DEC-04 are decided:
-
-- **If UFA adopts it:** a shared UFA governance document referenced by IACR's PSCLRI and by any future collective initiative.
-- **If the campaign holds it:** a Cordova 2028 cross-initiative standard, which UFA materials cite as an outside document.
-
-In either case, one definition of P, one certification rule and one privacy architecture.
-
-## 4. Campaign-repository integration items (for later, not done here)
-
-| Campaign research area (per directive) | Integration item |
+| Responsibility | Repository |
 | --- | --- |
-| Cordova 2028 constitutional research | Link this initiative; adopt the rights-status ladder |
-| Cross-initiative research standards | Register the Majority Public Authorization Standard; standing review question |
-| Legislative Market Capture and Economic Liberty Protection | Use [05](05-adverse-authority-and-counterargument-register.md) ADV-03 and ADV-04 and the lobbying guardrails in [06](06-legislative-due-process-framework.md) §8 |
-| Government-Induced Economic Reliance | Reconcile with [07](07-human-reliance-and-human-time-framework.md) Part A |
-| Irrecoverable Human Time Standard | Reconcile with [07](07-human-reliance-and-human-time-framework.md) Part B |
-| National Productive Creation and Human Prosperity | Link T-measures |
-| National Financial Structures and Human Prosperity | Link reliance factors for savings, retirement and debt |
-| Cumulative Human Extraction and Financial Feedback | Link human-time aggregation rules |
-| Human well-being economic measurement | Link [07](07-human-reliance-and-human-time-framework.md) B4 dignity rules |
-| Existing hemp legislative research and creator-credit article | Reconcile with [12](12-hemp-case-study.md) (DEC-14) |
+| Independent constitutional analysis | United for Accountability (this folder) |
+| Judicial precedents and opposing legal arguments | United for Accountability |
+| Legislative due process research | United for Accountability |
+| Hemp and other industry case studies | United for Accountability, following independent adoption |
+| The campaign's proposed majority authorization standard | Cordova 2028 |
+| Campaign policy development and proposed legislation | Cordova 2028 |
+| Public participation architecture | Cordova 2028, subject to separate authorization |
 
-## 5. Conflicting definitions to watch
+Documents 08 (standard), 09 (denominator), 10 (safeguards), 11 (participation architecture), 14 (legislative outline) and 22 (activation checklist), and two items from [20](20-public-education-and-illustration-specs.md), were removed from this folder for transfer to the campaign repository. The related decisions are marked **transferred-to-campaign** in [18](18-decision-register.md).
 
-- "Activation": here, Stage E consideration of a disclosed lawful action; in existing pages, sometimes implies legal effect. Use this initiative's definition.
-- "Retained rights": here, ladder L1–L3 unless judicially recognized; existing pages use stronger language (IACR 54 C1, C9).
-- "Denominator": align on all adult residents including territories.
+**How UFA refers to the campaign standard:** as an outside document. UFA research may state the legal limits that apply to any majority-authorization proposal (CLM-21, CLM-23, CASE-47) but does not adopt, endorse or administer the campaign's standard.
+
+## 4. Hemp reconciliation (DEC-14)
+
+The campaign's creator-credit article is published in the campaign repository. Reconciling [12](12-hemp-case-study.md) with it means checking facts and dates for consistency, **without reopening or changing the published article**. Any differences are resolved in this study or noted here.
+
+## 5. Terms to keep consistent
+
+- "Retained rights": ladder L1–L3 unless judicially recognized ([02](02-constitutional-research-memorandum.md) §1). Existing pages use stronger language (IACR 54 C1, C9).
+- "Activation" and "majority threshold": campaign terms when they refer to the campaign standard; UFA uses them only for PSCLRI.

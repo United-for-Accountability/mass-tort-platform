@@ -6,7 +6,7 @@
 
 1. Every legal statement carries its status in plain words: "courts have held," "this is a proposal," "this is a moral argument," or "no court has accepted this."
 2. Never say the Ninth Amendment "guarantees" livelihood, reliance or time. Say it "tells us the listed rights are not the only rights the people keep," and that courts have not treated it as a source of enforceable rights.
-3. Never describe the majority threshold as a constitutional requirement, or say that reaching it would give anything legal force.
+3. Never describe any majority threshold as a constitutional requirement, or say that reaching it would give anything legal force. Explainers about the campaign's proposed majority standard are campaign materials, not UFA materials.
 4. Present supporting and opposing authority together.
 5. Projected losses are labeled projections.
 6. No claim below V1 ([17](17-evidence-and-claim-register.md)).
@@ -22,7 +22,6 @@
 | E-3 | "Reliance: why agencies must consider it and Congress need not" | The APA asymmetry | [06](06-legislative-due-process-framework.md) |
 | E-4 | "Human time: measuring what money misses" | T-measures; dignity rules | [07](07-human-reliance-and-human-time-framework.md) |
 | E-5 | "The hemp change: what happened, what the evidence says on both sides" | Timeline, health evidence, economic projections, lawsuits | [12](12-hemp-case-study.md) |
-| E-6 | "Majority authorization: what it would mean and what it would not" | Self-imposed rule; rights do not depend on it | [08](08-majority-public-authorization-standard.md), [10](10-individual-and-minority-rights-safeguards.md) |
 
 ## 3. Interactive illustrations
 
@@ -30,13 +29,6 @@
 
 - **Interaction:** the reader picks scenarios (a license revoked; a tax rate raised for everyone; a product banned nationwide; a permit denied) and sorts them; feedback explains which receive a hearing and why, citing *Londoner* and *Bi-Metallic*.
 - **Accuracy check:** each scenario's answer reviewed by administrative-law reviewer.
-
-### I-2 Threshold calculator (demonstration only)
-
-- **Inputs:** a population P (default: the published official estimate, with its vintage) and an uncertainty margin.
-- **Outputs:** S_min = floor(P ÷ 2) + 1; conservative S_min from P_upper; comparison to reference numbers (recent presidential turnout).
-- **Must show:** "This is a demonstration of arithmetic. No authorization is open. Reaching this number would not create legal rights or authority."
-- **Must not:** accept, store or transmit any personal data; display a progress bar toward a live goal.
 
 ### I-3 Human time timeline
 

@@ -33,12 +33,12 @@ Generated from [registers/claims.json](registers/claims.json) and [registers/sou
 | CLM-14 | Lobbying expenditures, ownership structures and financial benefit do not by themselves establish that lobbying caused a law or that it was improper. | legal-interpretation | R | CASE-18, SRC-064, SRC-065 | 06 |  |
 | CLM-15 | The Constitution does not require policymakers to listen or respond to petitioners. | established-law | R | CASE-22 | 02 |  |
 | CLM-16 | Courts do not look behind an enrolled bill, and each House determines its own procedural rules. | established-law | R | CASE-41, SRC-006 | 02 |  |
-| CLM-17 | One legislature cannot bind its successors, though government contractual promises can support damages. | established-law | R | CASE-49, CASE-31 | 14 |  |
+| CLM-17 | One legislature cannot bind its successors, though government contractual promises can support damages. | established-law | R | CASE-49, CASE-31 | 06 |  |
 | CLM-18 | Equitable estoppel against the government is rarely available. | established-law | R | CASE-37 | 07 |  |
 | CLM-19 | A bill of attainder requires specificity and punishment; industry-wide economic regulation generally fails both. | established-law | R | CASE-35, CASE-34 | 02 |  |
 | CLM-20 | The Ex Post Facto Clauses apply only to criminal laws. | established-law | R | CASE-36 | 02 |  |
-| CLM-21 | Majority public authorization creates no legal standing, constitutional authority, enforceable right or entitlement to a remedy. | legal-interpretation | R | SRC-067, SRC-007, CASE-47 | 08 |  |
-| CLM-22 | A majority of the adult resident population is roughly 130 million or more people, comparable to total presidential-election turnout. | reported-fact | R | SRC-074, SRC-045, SRC-058 | 08 |  |
+| CLM-21 | Majority public authorization creates no legal standing, constitutional authority, enforceable right or entitlement to a remedy. | legal-interpretation | R | SRC-067, SRC-007, CASE-47 | 05 |  |
+| CLM-22 | A majority of the adult resident population is roughly 130 million or more people, comparable to total presidential-election turnout. | reported-fact | R | SRC-074, SRC-045, SRC-058 | 05 |  |
 | CLM-23 | There is no federal initiative or referendum; binding national popular lawmaking would require an Article V amendment. | established-law | R | SRC-008, SRC-057 | 15 |  |
 | CLM-24 | The 2018 Farm Bill defined hemp as cannabis with no more than 0.3% delta-9 THC on a dry-weight basis. | established-law | R | SRC-019, SRC-020 | 12 |  |
 | CLM-25 | Pub. L. 119-37 § 781 (Nov. 12, 2025) narrowed the hemp definition to count total THC and to exclude synthesized cannabinoids and finished products with more than 0.4 mg total THC per container. | reported-fact | V2 | SRC-021, SRC-022 | 12 | Primary text not read (UQ-H7). |
@@ -52,10 +52,10 @@ Generated from [registers/claims.json](registers/claims.json) and [registers/sou
 | CLM-33 | The Regulatory Flexibility Act requires small-entity analysis by agencies, not Congress. | established-law | R | SRC-036 | 06 |  |
 | CLM-34 | UMRA requires CBO mandate statements and provides waivable points of order. | established-law | R | SRC-037 | 06 |  |
 | CLM-35 | The Lobbying Disclosure Act requires registration and periodic reports; lobbying disclosure is constitutional. | established-law | R | SRC-039, SRC-066 | 06 |  |
-| CLM-36 | Existing UFA declaration forms for the FTCA consent challenge and People’s Last Resort collect name, email, phone and location alongside adult-majority attestations. | verified-fact | V1 | SRC-060, SRC-061 | 11 |  |
+| CLM-36 | Existing UFA declaration forms for the FTCA consent challenge and People’s Last Resort collect name, email, phone and location alongside adult-majority attestations. | verified-fact | V1 | SRC-060, SRC-061 | 18 |  |
 | CLM-37 | UFA’s published independence framework states that campaign requests to start, stop, soften or sharpen research are logged, disclosed and refused. | verified-fact | V1 | SRC-059 | 18 |  |
-| CLM-38 | Fundamental rights may not be submitted to vote. | established-law | R | CASE-47 | 10 |  |
-| CLM-39 | Federal law bars foreign-national contributions and expenditures in U.S. elections; whether non-citizen participation in a campaign-run authorization raises issues requires counsel review. | legal-interpretation | R | SRC-049 | 09 |  |
+| CLM-38 | Fundamental rights may not be submitted to vote. | established-law | R | CASE-47 | 03 |  |
+| CLM-39 | Federal law bars foreign-national contributions and expenditures in U.S. elections; whether non-citizen participation in a campaign-run authorization raises issues requires counsel review. | legal-interpretation | R | SRC-049 | 21 |  |
 | CLM-40 | The Privileges or Immunities Clause was narrowly construed in Slaughter-House and has since been applied only to the right to travel. | established-law | R | CASE-03, CASE-20, CASE-45 | 02 |  |
 | CLM-41 | Equal protection principles apply to the federal government through the Fifth Amendment. | established-law | R | SRC-068 | 02 |  |
 | CLM-42 | Madison wrote in Federalist Nos. 44 and 62 that unstable laws advantage well-informed speculators at the expense of industrious citizens. | moral-principle | R | SRC-011, SRC-012 | 03 | Historical and moral support only. |

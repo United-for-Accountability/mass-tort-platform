@@ -214,7 +214,7 @@
    "id": "CLM-17",
    "classification": "established-law",
    "verification": "R",
-   "doc": "14",
+   "doc": "06",
    "text": "One legislature cannot bind its successors, though government contractual promises can support damages.",
    "authorities": [
     "CASE-49",
@@ -260,7 +260,7 @@
    "id": "CLM-21",
    "classification": "legal-interpretation",
    "verification": "R",
-   "doc": "08",
+   "doc": "05",
    "text": "Majority public authorization creates no legal standing, constitutional authority, enforceable right or entitlement to a remedy.",
    "authorities": [
     "SRC-067",
@@ -273,7 +273,7 @@
    "id": "CLM-22",
    "classification": "reported-fact",
    "verification": "R",
-   "doc": "08",
+   "doc": "05",
    "text": "A majority of the adult resident population is roughly 130 million or more people, comparable to total presidential-election turnout.",
    "authorities": [
     "SRC-074",
@@ -439,7 +439,7 @@
    "id": "CLM-36",
    "classification": "verified-fact",
    "verification": "V1",
-   "doc": "11",
+   "doc": "18",
    "text": "Existing UFA declaration forms for the FTCA consent challenge and People’s Last Resort collect name, email, phone and location alongside adult-majority attestations.",
    "authorities": [
     "SRC-060",
@@ -462,7 +462,7 @@
    "id": "CLM-38",
    "classification": "established-law",
    "verification": "R",
-   "doc": "10",
+   "doc": "03",
    "text": "Fundamental rights may not be submitted to vote.",
    "authorities": [
     "CASE-47"
@@ -473,7 +473,7 @@
    "id": "CLM-39",
    "classification": "legal-interpretation",
    "verification": "R",
-   "doc": "09",
+   "doc": "21",
    "text": "Federal law bars foreign-national contributions and expenditures in U.S. elections; whether non-citizen participation in a campaign-run authorization raises issues requires counsel review.",
    "authorities": [
     "SRC-049"

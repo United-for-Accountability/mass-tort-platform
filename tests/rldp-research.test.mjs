@@ -33,9 +33,11 @@ const claimIds = new Set(claims.map((c) => c.id));
 const decisionIds = new Set(decisions.map((d) => d.id));
 const riskIds = new Set(risks.map((r) => r.id));
 
-test('all 22 numbered deliverables and the README exist with HOLD status', () => {
-  for (let i = 1; i <= 22; i += 1) {
-    const nn = String(i).padStart(2, '0');
+const RETAINED = ['01', '02', '03', '04', '05', '06', '07', '12', '13', '15', '16', '17', '18', '19', '20', '21', '23'];
+const CAMPAIGN = ['08', '09', '10', '11', '14', '22'];
+
+test('retained UFA deliverables and the README exist with HOLD status', () => {
+  for (const nn of RETAINED) {
     const text = docByNumber(nn);
     assert.match(text, new RegExp(`^# ${nn} — `), `${nn} has a numbered title`);
     assert.match(text, /\*\*Project:\*\* RLDP initiative/, `${nn} names the project`);
@@ -97,7 +99,7 @@ test('decision and risk registers', () => {
     assert.ok(docByNumber('19').includes(r.id));
   }
   const gated = decisions.filter((d) => d.status === 'requires-separate-approval').map((d) => d.title).join(' ');
-  for (const label of ['litigation', 'collection form', 'external parties', 'constitutional amendment', 'public education page', 'Merging']) {
+  for (const label of ['litigation', 'external parties', 'public education page', 'Merging']) {
     assert.ok(gated.includes(label), `"${label}" requires separate approval`);
   }
 });
@@ -110,14 +112,16 @@ test('every identifier cited in the documents exists in a register', () => {
   }
 });
 
-test('majority standard keeps its required formula and disclaimers', () => {
-  const doc = docByNumber('08');
-  assert.match(doc, /S_min = floor\(P ÷ 2\) \+ 1/);
-  assert.match(doc, /not\*\* an existing constitutional requirement/);
-  assert.match(doc, /Never lower the threshold/);
-  assert.match(doc, /statistically representative opinion poll/);
-  assert.match(docByNumber('10'), /must never become an instrument for extinguishing the rights of an individual/);
+test('campaign-governance materials are kept out of UFA research', () => {
+  for (const nn of CAMPAIGN) assert.ok(!mdFiles.some((f) => f.startsWith(`${nn}-`)), `campaign document ${nn} is not in this folder`);
+  assert.doesNotMatch(allText, /S_min = floor/, 'the campaign threshold formula is not defined here');
   assert.doesNotMatch(allText, /majority (authorization|threshold) is (a|an existing) constitutional requirement/i);
+  for (const d of decisions.filter((x) => ['DEC-02', 'DEC-03', 'DEC-05', 'DEC-06', 'DEC-08', 'DEC-09', 'DEC-12', 'DEC-16', 'DEC-19'].includes(x.id))) {
+    assert.equal(d.status, 'transferred-to-campaign', `${d.id} is transferred`);
+  }
+  const adoption = docByNumber('23');
+  assert.match(adoption, /no adoption decision has been made/);
+  assert.equal(decisions.find((x) => x.id === 'DEC-01').status, 'open', 'UFA adoption remains undecided');
 });
 
 test('relative links resolve', () => {

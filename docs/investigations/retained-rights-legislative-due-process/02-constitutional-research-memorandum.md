@@ -99,7 +99,7 @@ The rule in *Bi-Metallic* (CASE-02) rests on four reasons, each of which the ini
 ## 6. Questions for counsel
 
 - CQ-A: Is the economic-protectionism split (CLM-05) a realistic vehicle for any affected group, and in which circuits?
-- CQ-B: Could a federal statute require Congress itself to prepare reliance and human-impact assessments, enforceable by point of order only? ([14](14-proposed-legislative-outline.md))
+- CQ-B: Could a federal statute require Congress itself to prepare reliance and human-impact assessments, enforceable by point of order only? ([06](06-legislative-due-process-framework.md) §5)
 - CQ-C: When does a government promise become a *Winstar* contract rather than a revocable policy?
 - CQ-D: Do state constitutions in the states most affected by the hemp change provide stronger economic-liberty review than the federal Constitution?
 - CQ-E: Would describing the Ninth Amendment interests as "retained rights" in public material mislead readers about their legal status? (See RSK-01.)

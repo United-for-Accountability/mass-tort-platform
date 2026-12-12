@@ -3,93 +3,94 @@
  "statuses": [
   "open",
   "requires-separate-approval",
-  "decided"
+  "decided",
+  "transferred-to-campaign"
  ],
  "decisions": [
   {
    "id": "DEC-01",
-   "title": "Institutional placement and independence: whether UFA leadership independently adopts this scope, or the materials move to the Cordova 2028 repository",
-   "owner": "candidate-and-ufa-leadership",
+   "title": "Whether UFA independently adopts the constitutional, legislative due process and industry research in this folder",
+   "owner": "ufa-leadership",
    "status": "open",
-   "recommendation": "UFA’s framework requires refusal of campaign-requested research (CLM-37). Either UFA leadership adopts the scope on the record with independent review, or the campaign holds these materials. Do not merge until decided.",
-   "doc": "01",
+   "recommendation": "The candidate proposed separating campaign governance from independent research (2026-12-12); campaign materials removed from this PR. UFA leadership decides adoption under its independence framework and records it in [23]. Do not merge until decided.",
+   "doc": "23",
    "blocks": "merge"
   },
   {
    "id": "DEC-02",
    "title": "Final population denominator definition, including citizenship, territories, incarcerated and institutionalized people",
    "owner": "candidate",
-   "status": "open",
-   "recommendation": "All adult residents of the 50 states, DC and the territories; secondary counts reported for context only.",
-   "doc": "09",
+   "status": "transferred-to-campaign",
+   "recommendation": "Candidate decided 2026-12-12: adult residents of the states, DC and the territories, including incarcerated adults. Transferred to the Cordova 2028 repository on 2026-12-12 with the campaign-governance materials; not a UFA decision.",
+   "doc": "21",
    "blocks": "stage-D"
   },
   {
    "id": "DEC-03",
    "title": "Uncertainty margin and conservative certification rule; any proposed exception or modification to the threshold",
    "owner": "candidate",
-   "status": "open",
-   "recommendation": "Certify only if verified count net of audited invalid rate meets floor(P_upper / 2) + 1. Never lower the threshold.",
-   "doc": "08",
+   "status": "transferred-to-campaign",
+   "recommendation": "Transferred to the Cordova 2028 repository on 2026-12-12 with the campaign-governance materials; not a UFA decision.",
+   "doc": "21",
    "blocks": "stage-D"
   },
   {
    "id": "DEC-04",
    "title": "Relationship between this standard and the IACR PSCLRI review trigger",
-   "owner": "candidate-and-ufa-leadership",
+   "owner": "ufa-leadership",
    "status": "open",
-   "recommendation": "Separate purposes; one shared denominator and verification design.",
-   "doc": "08",
+   "recommendation": "If UFA retains PSCLRI, it should use the same denominator scope as the campaign standard or document why it differs; UFA decides independently.",
+   "doc": "21",
    "blocks": "stage-D"
   },
   {
    "id": "DEC-05",
    "title": "Length of authorization periods and re-verification rules",
    "owner": "candidate",
-   "status": "open",
-   "recommendation": "Fixed period (e.g., 12 months) with expiry; renewal requires fresh authorization.",
-   "doc": "09",
+   "status": "transferred-to-campaign",
+   "recommendation": "Transferred to the Cordova 2028 repository on 2026-12-12 with the campaign-governance materials; not a UFA decision.",
+   "doc": "21",
    "blocks": "stage-D"
   },
   {
    "id": "DEC-06",
    "title": "Material-change rule and triggers for renewed authorization; legislative-framework triggers",
    "owner": "candidate",
-   "status": "open",
-   "recommendation": "Changes to the right, action, remedy or request are presumed material.",
-   "doc": "08",
+   "status": "transferred-to-campaign",
+   "recommendation": "Transferred to the Cordova 2028 repository on 2026-12-12 with the campaign-governance materials; not a UFA decision.",
+   "doc": "21",
    "blocks": "stage-D"
   },
   {
    "id": "DEC-07",
    "title": "Whether held research should be kept in a private repository rather than this public repository",
    "owner": "candidate-and-ufa-leadership",
-   "status": "open",
-   "recommendation": "Consider moving held drafts to a private repository; pushing this branch makes them publicly readable.",
-   "doc": "01",
+   "status": "decided",
+   "recommendation": "Decided 2026-12-12: unpublished campaign-governance research belongs in the private campaign repository; removed from this public PR. Earlier commit 620b6be remains in public history unless rewritten.",
+   "doc": "21",
    "blocks": "none"
   },
   {
    "id": "DEC-08",
    "title": "Adoption of the legislative outline as a campaign position",
    "owner": "candidate",
-   "status": "requires-separate-approval",
-   "recommendation": "Do not adopt before independent review.",
-   "doc": "14",
+   "status": "transferred-to-campaign",
+   "recommendation": "Transferred to the Cordova 2028 repository on 2026-12-12 with the campaign-governance materials; not a UFA decision.",
+   "doc": "21",
    "blocks": "publication"
   },
   {
    "id": "DEC-09",
    "title": "Drafting or presenting any constitutional amendment",
    "owner": "candidate",
-   "status": "requires-separate-approval",
-   "recommendation": "Not recommended at this stage.",
-   "doc": "15",
+   "status": "transferred-to-campaign",
+   "recommendation": "Transferred to the Cordova 2028 repository on 2026-12-12 with the campaign-governance materials; not a UFA decision.",
+   "doc": "21",
    "blocks": "publication"
   },
   {
    "id": "DEC-10",
-   "title": "Engaging independent reviewers, contacting external parties or incurring expenses",
+   "title": "Engaging independent reviewers, contacting external parties or incurring expenses for UFA research",
    "owner": "candidate",
    "status": "requires-separate-approval",
    "recommendation": "Approve reviewer roles and budget first.",
@@ -98,7 +99,7 @@
   },
   {
    "id": "DEC-11",
-   "title": "Publishing any public education page or interactive illustration",
+   "title": "Publishing any UFA public education page or interactive illustration",
    "owner": "candidate",
    "status": "requires-separate-approval",
    "recommendation": "Only after independent review and claim verification to V1.",
@@ -109,9 +110,9 @@
    "id": "DEC-12",
    "title": "Building any collection form, database migration, identity-verification integration or public enrollment",
    "owner": "candidate",
-   "status": "requires-separate-approval",
-   "recommendation": "Do not build or integrate with existing forms.",
-   "doc": "11",
+   "status": "transferred-to-campaign",
+   "recommendation": "Transferred to the Cordova 2028 repository on 2026-12-12 with the campaign-governance materials; not a UFA decision.",
+   "doc": "21",
    "blocks": "stage-D"
   },
   {
@@ -119,8 +120,8 @@
    "title": "Review of existing FTCA and People’s Last Resort declaration forms against this privacy standard",
    "owner": "ufa-leadership",
    "status": "open",
-   "recommendation": "Separate review; outside this initiative’s scope; no changes made here.",
-   "doc": "11",
+   "recommendation": "Separate privacy assessment of the existing forms; do not connect them to any authorization system (candidate concurred 2026-12-12). No changes made here.",
+   "doc": "18",
    "blocks": "none"
   },
   {
@@ -128,7 +129,7 @@
    "title": "Locate and reconcile the hemp creator-credit article",
    "owner": "candidate",
    "status": "open",
-   "recommendation": "Provide its location; reconcile before either is published.",
+   "recommendation": "The creator-credit article is published in the private campaign repository, not accessible in this session. Reconcile the hemp study with it without changing the article.",
    "doc": "12",
    "blocks": "publication"
   },
@@ -145,9 +146,9 @@
    "id": "DEC-16",
    "title": "Whether non-citizen residents may participate in, and be counted toward, a campaign-run authorization",
    "owner": "candidate",
-   "status": "open",
-   "recommendation": "Keep in denominator; obtain campaign-finance counsel advice on participation.",
-   "doc": "09",
+   "status": "transferred-to-campaign",
+   "recommendation": "Noncitizen participation in a campaign-administered authorization requires legal and campaign-finance review (candidate, 2026-12-12). Transferred to the Cordova 2028 repository on 2026-12-12 with the campaign-governance materials; not a UFA decision.",
+   "doc": "21",
    "blocks": "stage-D"
   },
   {
@@ -172,9 +173,18 @@
    "id": "DEC-19",
    "title": "Merging, deploying or activating any stage beyond research",
    "owner": "candidate",
+   "status": "transferred-to-campaign",
+   "recommendation": "Transferred to the Cordova 2028 repository on 2026-12-12 with the campaign-governance materials; not a UFA decision.",
+   "doc": "21",
+   "blocks": "merge"
+  },
+  {
+   "id": "DEC-20",
+   "title": "Merging, deploying or publishing any material in this folder",
+   "owner": "ufa-leadership",
    "status": "requires-separate-approval",
-   "recommendation": "Maintain HOLD.",
-   "doc": "22",
+   "recommendation": "Maintain HOLD until DEC-01 is decided and claims are verified.",
+   "doc": "23",
    "blocks": "merge"
   }
  ]
