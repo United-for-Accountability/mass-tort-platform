@@ -1,0 +1,554 @@
+{
+ "schema": "ufa.rldp.claims.v1",
+ "classifications": [
+  "established-law",
+  "verified-fact",
+  "reported-fact",
+  "disputed-allegation",
+  "legal-interpretation",
+  "novel-theory",
+  "moral-principle",
+  "proposed-protection",
+  "legislative-proposal",
+  "unresolved"
+ ],
+ "claims": [
+  {
+   "id": "CLM-01",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "02",
+   "text": "General legislation requires no individual hearing; the legislative process provides the process due.",
+   "authorities": [
+    "CASE-02",
+    "CASE-21"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-02",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "02",
+   "text": "Individualized deprivations of protected property or liberty require notice and an opportunity to be heard, calibrated by Mathews balancing.",
+   "authorities": [
+    "CASE-01",
+    "CASE-10",
+    "CASE-09"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-03",
+   "classification": "legal-interpretation",
+   "verification": "R",
+   "doc": "02",
+   "text": "Courts treat the Ninth Amendment as a rule of construction, not an independent source of enforceable rights; no controlling authority recognizes livelihood, economic independence or reliance as a Ninth Amendment right.",
+   "authorities": [
+    "CASE-08",
+    "SRC-063",
+    "SRC-062",
+    "SRC-001"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-04",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "02",
+   "text": "Economic legislation is upheld if any reasonably conceivable state of facts supports it.",
+   "authorities": [
+    "CASE-06",
+    "CASE-07",
+    "CASE-17"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-05",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "05",
+   "text": "Federal circuits are split on whether pure economic protectionism is a legitimate government interest.",
+   "authorities": [
+    "CASE-25",
+    "CASE-26",
+    "CASE-27"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-06",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "02",
+   "text": "Unenumerated substantive due process rights must be carefully described and deeply rooted in history and tradition.",
+   "authorities": [
+    "CASE-11",
+    "CASE-12"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-07",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "02",
+   "text": "The liberty to pursue a calling is recognized but protected only against complete prohibition and under deferential review.",
+   "authorities": [
+    "CASE-39",
+    "CASE-40"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-08",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "07",
+   "text": "Retroactive economic legislation needs only a rational basis; the presumption against retroactivity is a rule of statutory interpretation.",
+   "authorities": [
+    "CASE-23",
+    "CASE-24",
+    "CASE-38"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-09",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "06",
+   "text": "Agencies changing policy must consider serious reliance interests and alternatives under the APA; Congress has no equivalent duty.",
+   "authorities": [
+    "CASE-32",
+    "SRC-035"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-10",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "05",
+   "text": "A prohibition on selling a product generally is not a taking of inventory or business value.",
+   "authorities": [
+    "CASE-28",
+    "CASE-29"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-11",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "05",
+   "text": "The Lucas categorical rule covers total deprivation of economically beneficial use of land.",
+   "authorities": [
+    "CASE-14"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-12",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "07",
+   "text": "Regulatory takings claims are generally assessed under Penn Central factors, including investment-backed expectations.",
+   "authorities": [
+    "CASE-13"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-13",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "06",
+   "text": "Petitioning government is immune from antitrust liability even when intended to harm competitors, subject to a narrow sham exception and with no conspiracy exception.",
+   "authorities": [
+    "CASE-18",
+    "CASE-19",
+    "CASE-42"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-14",
+   "classification": "legal-interpretation",
+   "verification": "R",
+   "doc": "06",
+   "text": "Lobbying expenditures, ownership structures and financial benefit do not by themselves establish that lobbying caused a law or that it was improper.",
+   "authorities": [
+    "CASE-18",
+    "SRC-064",
+    "SRC-065"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-15",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "02",
+   "text": "The Constitution does not require policymakers to listen or respond to petitioners.",
+   "authorities": [
+    "CASE-22"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-16",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "02",
+   "text": "Courts do not look behind an enrolled bill, and each House determines its own procedural rules.",
+   "authorities": [
+    "CASE-41",
+    "SRC-006"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-17",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "06",
+   "text": "One legislature cannot bind its successors, though government contractual promises can support damages.",
+   "authorities": [
+    "CASE-49",
+    "CASE-31"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-18",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "07",
+   "text": "Equitable estoppel against the government is rarely available.",
+   "authorities": [
+    "CASE-37"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-19",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "02",
+   "text": "A bill of attainder requires specificity and punishment; industry-wide economic regulation generally fails both.",
+   "authorities": [
+    "CASE-35",
+    "CASE-34"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-20",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "02",
+   "text": "The Ex Post Facto Clauses apply only to criminal laws.",
+   "authorities": [
+    "CASE-36"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-21",
+   "classification": "legal-interpretation",
+   "verification": "R",
+   "doc": "05",
+   "text": "Majority public authorization creates no legal standing, constitutional authority, enforceable right or entitlement to a remedy.",
+   "authorities": [
+    "SRC-067",
+    "SRC-007",
+    "CASE-47"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-22",
+   "classification": "reported-fact",
+   "verification": "R",
+   "doc": "05",
+   "text": "A majority of the adult resident population is roughly 130 million or more people, comparable to total presidential-election turnout.",
+   "authorities": [
+    "SRC-074",
+    "SRC-045",
+    "SRC-058"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-23",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "15",
+   "text": "There is no federal initiative or referendum; binding national popular lawmaking would require an Article V amendment.",
+   "authorities": [
+    "SRC-008",
+    "SRC-057"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-24",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "12",
+   "text": "The 2018 Farm Bill defined hemp as cannabis with no more than 0.3% delta-9 THC on a dry-weight basis.",
+   "authorities": [
+    "SRC-019",
+    "SRC-020"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-25",
+   "classification": "reported-fact",
+   "verification": "V2",
+   "doc": "12",
+   "text": "Pub. L. 119-37 § 781 (Nov. 12, 2025) narrowed the hemp definition to count total THC and to exclude synthesized cannabinoids and finished products with more than 0.4 mg total THC per container.",
+   "authorities": [
+    "SRC-021",
+    "SRC-022"
+   ],
+   "notes": "Primary text not read (UQ-H7)."
+  },
+  {
+   "id": "CLM-26",
+   "classification": "reported-fact",
+   "verification": "V2",
+   "doc": "12",
+   "text": "A 2026 stopgap appropriations law delayed the effective date from Nov. 12 to Dec. 11, 2026 without repealing the change.",
+   "authorities": [
+    "SRC-023",
+    "SRC-024",
+    "SRC-025"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-27",
+   "classification": "reported-fact",
+   "verification": "V2",
+   "doc": "12",
+   "text": "The federal restriction took effect Dec. 11, 2026; reports say neither Congress nor a court had blocked it.",
+   "authorities": [
+    "SRC-026",
+    "SRC-027",
+    "SRC-028",
+    "SRC-029"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-28",
+   "classification": "reported-fact",
+   "verification": "V2",
+   "doc": "12",
+   "text": "Hemp businesses filed suit Dec. 9, 2026 in the N.D. Tex. (Lubbock) alleging the change was enacted without hearings in a must-pass bill and challenging the similar-effects delegation.",
+   "authorities": [
+    "SRC-030",
+    "SRC-031"
+   ],
+   "notes": "Allegations are the plaintiffs’; ruling status unresolved (UQ-H6)."
+  },
+  {
+   "id": "CLM-29",
+   "classification": "disputed-allegation",
+   "verification": "V2",
+   "doc": "12",
+   "text": "Industry market-size estimates of roughly $28 billion to $38.7 billion are unverified estimates, the latter a litigation claim.",
+   "authorities": [
+    "SRC-030"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-30",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "12",
+   "text": "Congress’s commerce power reaches the market for cannabis products, including intrastate activity within a comprehensive scheme.",
+   "authorities": [
+    "CASE-30"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-31",
+   "classification": "reported-fact",
+   "verification": "R",
+   "doc": "07",
+   "text": "Job displacement among long-tenure workers has been associated with elevated mortality in peer-reviewed research.",
+   "authorities": [
+    "SRC-050"
+   ],
+   "notes": "Association in specific populations; not transferable without analysis."
+  },
+  {
+   "id": "CLM-32",
+   "classification": "reported-fact",
+   "verification": "R",
+   "doc": "06",
+   "text": "The 2004 tobacco quota buyout provided transition payments funded by assessments on manufacturers and importers.",
+   "authorities": [
+    "SRC-044"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-33",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "06",
+   "text": "The Regulatory Flexibility Act requires small-entity analysis by agencies, not Congress.",
+   "authorities": [
+    "SRC-036"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-34",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "06",
+   "text": "UMRA requires CBO mandate statements and provides waivable points of order.",
+   "authorities": [
+    "SRC-037"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-35",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "06",
+   "text": "The Lobbying Disclosure Act requires registration and periodic reports; lobbying disclosure is constitutional.",
+   "authorities": [
+    "SRC-039",
+    "SRC-066"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-36",
+   "classification": "verified-fact",
+   "verification": "V1",
+   "doc": "18",
+   "text": "Existing UFA declaration forms for the FTCA consent challenge and People’s Last Resort collect name, email, phone and location alongside adult-majority attestations.",
+   "authorities": [
+    "SRC-060",
+    "SRC-061"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-37",
+   "classification": "verified-fact",
+   "verification": "V1",
+   "doc": "18",
+   "text": "UFA’s published independence framework states that campaign requests to start, stop, soften or sharpen research are logged, disclosed and refused.",
+   "authorities": [
+    "SRC-059"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-38",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "03",
+   "text": "Fundamental rights may not be submitted to vote.",
+   "authorities": [
+    "CASE-47"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-39",
+   "classification": "legal-interpretation",
+   "verification": "R",
+   "doc": "21",
+   "text": "Federal law bars foreign-national contributions and expenditures in U.S. elections; whether non-citizen participation in a campaign-run authorization raises issues requires counsel review.",
+   "authorities": [
+    "SRC-049"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-40",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "02",
+   "text": "The Privileges or Immunities Clause was narrowly construed in Slaughter-House and has since been applied only to the right to travel.",
+   "authorities": [
+    "CASE-03",
+    "CASE-20",
+    "CASE-45"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-41",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "02",
+   "text": "Equal protection principles apply to the federal government through the Fifth Amendment.",
+   "authorities": [
+    "SRC-068"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-42",
+   "classification": "moral-principle",
+   "verification": "R",
+   "doc": "03",
+   "text": "Madison wrote in Federalist Nos. 44 and 62 that unstable laws advantage well-informed speculators at the expense of industrious citizens.",
+   "authorities": [
+    "SRC-011",
+    "SRC-012"
+   ],
+   "notes": "Historical and moral support only."
+  },
+  {
+   "id": "CLM-43",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "03",
+   "text": "The Ninth Amendment answered the Federalist No. 84 concern that enumerating rights would imply others were surrendered.",
+   "authorities": [
+    "SRC-010",
+    "SRC-014"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-44",
+   "classification": "established-law",
+   "verification": "R",
+   "doc": "02",
+   "text": "Courts no longer defer to agency interpretations of ambiguous statutes.",
+   "authorities": [
+    "CASE-44"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "CLM-45",
+   "classification": "legal-interpretation",
+   "verification": "R",
+   "doc": "02",
+   "text": "State constitutions can provide stronger economic-liberty review than the federal Constitution.",
+   "authorities": [
+    "CASE-33"
+   ],
+   "notes": ""
+  }
+ ]
+}
