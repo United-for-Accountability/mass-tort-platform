@@ -79,3 +79,11 @@ test('December 20 reconciliation adds proposed principles and research-only boun
     return /export const RELEASED = false;/.test(page);
   }
 });
+
+
+test('held route returns notFound from getStaticProps until release', () => {
+  assert.match(page, /export async function getStaticProps\(\)/);
+  assert.match(page, /return RELEASED \? \{ props: \{\} \} : \{ notFound: true \};/);
+  const doc = readFileSync(join(root, 'docs/investigations/federal-institutional-integrity-independent-voice/README.md'), 'utf8');
+  assert.match(doc, /getStaticProps` returns `\{ notFound: true \}`/);
+});

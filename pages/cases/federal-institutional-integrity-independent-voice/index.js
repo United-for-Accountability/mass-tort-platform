@@ -284,3 +284,9 @@ export default function FederalInstitutionalIntegrity() {
     </>
   );
 }
+
+// HOLD: while RELEASED is false, direct requests to this route must receive the 404 page
+// (not merely noindex). Release requires explicit authorization and a fresh build.
+export async function getStaticProps() {
+  return RELEASED ? { props: {} } : { notFound: true };
+}

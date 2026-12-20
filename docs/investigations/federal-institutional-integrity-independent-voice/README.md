@@ -38,7 +38,7 @@ For this United for Accountability repository, the reconciliation remains resear
 - No link is created to the held Cordova 2028 initiative or held publication materials while both records remain under HOLD.
 - FIIIVI-D-012 (release), FIIIVI-D-015 (permanent program designation) and the newer decisions remain pending. Release requires the separate checklist below plus campaign-side release approvals.
 
-Status remains **HOLD**. Targeted tests are rerun on this branch; full build and independent/legal review remain outstanding unless separately recorded.
+Status remains **HOLD**. While `RELEASED = false`, `getStaticProps` returns `{ notFound: true }`, so direct requests receive the 404 page rather than only a noindex page; the route remains excluded from `/cases` and Vercel deployments remain disabled for this branch. Releasing requires an explicit recorded decision, setting `RELEASED = true`, removing/updating hold controls as applicable and a fresh build. Targeted tests are rerun on this branch; full build and independent/legal review remain outstanding unless separately recorded.
 
 ## What it does not do
 
