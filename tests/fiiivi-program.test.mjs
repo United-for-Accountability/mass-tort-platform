@@ -44,3 +44,19 @@ test('docs record the canonical location and release checklist', () => {
   assert.match(doc, /Canonical record/);
   assert.match(doc, /Release checklist/);
 });
+
+test('expanded scope remains educational and held', () => {
+  for (const phrase of [
+    'military personnel and veterans',
+    'contractor and subcontractor',
+    'January 1, 2013',
+    'Universal Public Service Integrity and Restoration Principle',
+    'equal human value',
+    'No public intake is open',
+  ]) assert.ok(page.includes(phrase), phrase);
+  const doc = readFileSync(join(root, 'docs/investigations/federal-institutional-integrity-independent-voice/README.md'), 'utf8');
+  assert.match(doc, /campaign repository is the canonical source/);
+  assert.match(doc, /no intake/);
+  const vercel = JSON.parse(readFileSync(join(root, 'vercel.json'), 'utf8'));
+  assert.equal(vercel.git.deploymentEnabled['program/federal-institutional-integrity-independent-voice'], false);
+});

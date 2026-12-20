@@ -16,6 +16,14 @@
 - Studies structures, not the private motives of officials. Voluntary praise of a president is not, by itself, evidence of coercion.
 - Applies the same rules to every administration, including a future Cordova administration.
 
+## December 19, 2026 — public service restoration companion scope
+
+At the candidate's direction, reconcile the proposed program with the canonical FIIIVI public service restoration supplement (campaign PR #189, doc 21). Research and education now expressly include current/former civilian federal employees, military personnel (including Reserve and National Guard subject to duty status/jurisdiction), veterans alleging retaliation during service, contractors, subcontractors, eligible grant-funded personnel, intelligence personnel and independent oversight officials. Distinguish the original eight-category taxonomy from this expanded research crosswalk. Apply the proposed Universal Public Service Integrity and Restoration and Human Life, Family and Future Protection principles equally to every administration, including a Cordova administration, pending formal adoption. No authority is created here.
+
+The initial proposed retrospective window begins January 1, 2013 through 2029 and onward; earlier cases may be evaluated when feasible and lawful. Examine retaliation and public harm as distinct tracks, including family/household consequences and potential financial conflicts or outsourcing incentives with evidence and counterevidence. Refer military/service-record, civilian and contractor employment remedies to the appropriate legal authorities; no guaranteed remedy, no claim of jurisdiction, no intake, no adjudication, no promise of clearance restoration. Preserve lawful orders, confidentiality, due process and existing filing deadlines. Encourage only lawful personal recordkeeping and authorized reporting/preservation; no removal of protected government records and no case submissions to UFA or campaign.
+
+The campaign repository is the canonical source for the legal authority matrix, principles, eligibility and restoration model, back-pay educational examples and decisions. UFA provides research and public education, not a parallel case register or benefit program. Research authorization does not approve release or operational implementation. FIIIVI-D-012, D-015, and relevant newer decisions remain pending.
+
 ## What it does not do
 
 - It does not file or prepare litigation, recruit claimants, take public submissions or raise funds.

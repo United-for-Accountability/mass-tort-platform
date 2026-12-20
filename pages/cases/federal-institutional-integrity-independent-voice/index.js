@@ -51,6 +51,11 @@ const questions = [
 ];
 
 const sources = [
+  ['10 U.S.C. § 1034: military whistleblower protections', 'https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title10-section1034&num=0&edition=prelim'],
+  ['10 U.S.C. § 1552: military records correction', 'https://uscode.house.gov/us/usc/t10/s1552/'],
+  ['41 U.S.C. § 4712: contractor whistleblower protections', 'https://uscode.house.gov/us/usc/119-154/t41/s4712/'],
+  ['10 U.S.C. § 4701: defense contractor whistleblower protections', 'https://uscode.house.gov/us/usc/119-134/t10/s4701/'],
+  ['NARA: federal employee recordkeeping', 'https://www.archives.gov/records-mgmt/transition/records-management-guidance-federal-employees'],
   ['5 U.S.C. § 3331: oath of office', 'https://www.law.cornell.edu/uscode/text/5/3331'],
   ['5 U.S.C. § 2302: prohibited personnel practices', 'https://www.law.cornell.edu/uscode/text/5/2302'],
   ['5 U.S.C. § 7211: employees’ right to petition Congress', 'https://www.law.cornell.edu/uscode/text/5/7211'],
@@ -164,6 +169,32 @@ export default function FederalInstitutionalIntegrity() {
               </tbody>
             </table>
           </div>
+        </Section>
+
+        <Section id="restoration" title="Public service restoration across personnel categories (proposed)">
+          <p>
+            Public service includes civilian workers, military personnel and veterans, federal contractor and subcontractor
+            employees, eligible grant-funded workers, intelligence personnel and independent oversight officials. The
+            proposed retrospective research begins January 1, 2013 and continues through 2029 and onward, including any
+            future Cordova administration.
+          </p>
+          <p className="mt-3">
+            The proposed Universal Public Service Integrity and Restoration Principle recognizes equal human value and
+            accountability without assuming identical legal remedies. Study military record correction, contractor employment
+            relief and civilian personnel remedies through their distinct lawful channels. No public or private institution
+            should use outsourcing or employment classifications to evade accountability.
+          </p>
+          <p className="mt-3">
+            Investigate evidence of wrongful retaliation, its effects on families and children, any resulting public harm
+            and possible financial conflicts, without presuming guilt or motivation. Restoration would be voluntary and
+            subject to independent findings, applicable legal authority and due process. This program provides research and
+            public education only, not legal determinations or guarantees of relief.
+          </p>
+          <p className="mt-3">
+            Current and former workers should preserve only personal records and copies they are authorized to retain, use
+            appropriate lawful reporting channels and meet existing filing deadlines. Do not remove protected government
+            records or send sensitive information to this program. No public intake is open.
+          </p>
         </Section>
 
         <Section id="standard" title="Questions every investigation will ask">
