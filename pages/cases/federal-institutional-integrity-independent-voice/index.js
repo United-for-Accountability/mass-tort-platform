@@ -9,7 +9,7 @@ export const RELEASED = false;
 const title = 'Federal Institutional Integrity and Independent Voice';
 const url = 'https://www.unitedforaccountability.org/cases/federal-institutional-integrity-independent-voice';
 const description =
-  'A proposed permanent institutional accountability program: research and public education on whether credible evidence of harm, including scientific, statistical and economic findings, can reach the federal leaders responsible for acting on it. No lawsuit has been filed.';
+  'A proposed permanent institutional accountability program: research and public education on whether credible evidence of harm, including scientific, statistical and economic findings, can reach the federal leaders responsible for acting on it. No lawsuit has been filed and no public intake, case registry or operational program is open.';
 
 export const protections = [
   ['Freedom from compelled personal praise of elected officials', 'Define compelled personal praise as a prohibited personnel practice, while preserving the duty to carry out and accurately communicate official policy.'],
@@ -100,7 +100,7 @@ export default function FederalInstitutionalIntegrity() {
         </p>
         <h1 className="text-3xl sm:text-4xl font-bold text-blue-900 mt-2 mb-4">{title}</h1>
         <div role="note" className="border-l-4 border-amber-500 bg-amber-50 p-4 mb-8">
-          <p className="font-semibold">Discussion draft. No lawsuit has been filed. Nothing has been decided.</p>
+          <p className="font-semibold">Discussion draft. No lawsuit has been filed and no public intake, case registry or operational program is open. Nothing has been decided.</p>
           <p className="mt-2">
             Every protection below is a proposal. None is law. Independent and legal review have not been completed, and
             no reviewer has endorsed the program. This is not legal advice. Do not send classified information,
@@ -195,6 +195,42 @@ export default function FederalInstitutionalIntegrity() {
             appropriate lawful reporting channels and meet existing filing deadlines. Do not remove protected government
             records or send sensitive information to this program. No public intake is open.
           </p>
+        </Section>
+
+        <Section id="restoration-principles" title="Proposed restoration principles (pending formal adoption)">
+          <p>
+            The companion Cordova 2028 research record adds two proposed principles for discussion. Neither is adopted,
+            enacted or enforceable, and this program does not apply them to any person or case:
+          </p>
+          <ul className="list-disc pl-6 space-y-2 mt-3">
+            <li>
+              <strong>Universal Public Service Integrity and Restoration Principle (proposed).</strong> Anyone entrusted
+              with performing, supporting, overseeing or protecting a public function should have meaningful protection
+              against wrongful retaliation for lawful reporting, protecting life, upholding constitutional
+              responsibilities or identifying preventable harm. Outsourcing, privatization or employment classification
+              should not be used to evade accountability. Equal human value does not mean identical statutory remedies.
+            </li>
+            <li>
+              <strong>Human Life, Family and Future Protection Principle (proposed).</strong> Public servants have
+              families, responsibilities and futures beyond employment. Credible evidence of wrongful harm or financial
+              conflicts should be investigated without presuming motive or guilt, with lawful restoration and prevention
+              applied equally across administrations, including a future Cordova administration.
+            </li>
+          </ul>
+          <p className="mt-3">
+            The exact proposed wording, legal authority matrix, source limits and decision status are maintained only in
+            the canonical campaign research record so the two repositories do not drift.
+          </p>
+        </Section>
+
+        <Section id="boundaries" title="Research and education only — no operational program">
+          <ul className="list-disc pl-6 space-y-2">
+            <li>No public intake, complaint form, case registry, benefit program, legal representation or case determination is open or offered here.</li>
+            <li>United for Accountability does not duplicate the canonical legal research, authority matrix, restoration financial model or decision register held with the Cordova 2028 initiative.</li>
+            <li>No reviewer has been contacted or has endorsed this program; no outreach, spending, filing or activation is authorized.</li>
+            <li>While both records are held, this page does not link to the held Cordova 2028 initiative or its draft publication materials.</li>
+            <li>Do not send classified, privileged, medical, third-party personal or protected government records to United for Accountability.</li>
+          </ul>
         </Section>
 
         <Section id="standard" title="Questions every investigation will ask">

@@ -24,6 +24,22 @@ The initial proposed retrospective window begins January 1, 2013 through 2029 an
 
 The campaign repository is the canonical source for the legal authority matrix, principles, eligibility and restoration model, back-pay educational examples and decisions. UFA provides research and public education, not a parallel case register or benefit program. Research authorization does not approve release or operational implementation. FIIIVI-D-012, D-015, and relevant newer decisions remain pending.
 
+
+## December 20, 2026 — reconciliation with canonical campaign research
+
+This program page and docket are reconciled with the updated canonical campaign record in Cordova-for-President/cordova-website draft PR #189 (branch `feature/federal-institutional-integrity-independent-voice`). The canonical record now includes generated documents 22–38, an expanded coverage/authority matrix, draft legal analysis, draft legislative and executive options, a preliminary restoration fiscal/staffing model, institutional knowledge recovery and public-harm/household protocols, financial-conflict and national-security research, 12 acceptance scenarios, 8 restoration reviewer packages, 5 release approval packets and **24 pending formal decisions** (FIIIVI-D-001–D-024). None is approved, adopted, enacted or operational.
+
+The canonical record also includes 12 new educational interactives (6 original preserved; 18 total), an offline incident documentation template, an official resource guide, accessible statement HTML and a separately labeled proposed headline-reconciliation PDF. The candidate-supplied PDF remains unchanged and is the official-statement reference. All campaign routes, images, PDFs and drafts remain held behind disabled deployments and false release flags.
+
+For this United for Accountability repository, the reconciliation remains research and public education only:
+
+- The program page adds concise summaries of the proposed Universal Public Service Integrity and Restoration and Human Life, Family and Future Protection principles and a boundaries section; it does not duplicate the exact wording, legal matrix, fiscal model or decision register.
+- No public intake, case registry, benefit program, legal determination, operational remedy, outreach, filing, spending or activation is open or authorized.
+- No link is created to the held Cordova 2028 initiative or held publication materials while both records remain under HOLD.
+- FIIIVI-D-012 (release), FIIIVI-D-015 (permanent program designation) and the newer decisions remain pending. Release requires the separate checklist below plus campaign-side release approvals.
+
+Status remains **HOLD**. Targeted tests are rerun on this branch; full build and independent/legal review remain outstanding unless separately recorded.
+
 ## What it does not do
 
 - It does not file or prepare litigation, recruit claimants, take public submissions or raise funds.

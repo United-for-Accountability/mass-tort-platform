@@ -60,3 +60,22 @@ test('expanded scope remains educational and held', () => {
   const vercel = JSON.parse(readFileSync(join(root, 'vercel.json'), 'utf8'));
   assert.equal(vercel.git.deploymentEnabled['program/federal-institutional-integrity-independent-voice'], false);
 });
+
+test('December 20 reconciliation adds proposed principles and research-only boundaries', () => {
+  for (const phrase of [
+    'Universal Public Service Integrity and Restoration Principle',
+    'Human Life, Family and Future Protection Principle',
+    'Research and education only — no operational program',
+    'No public intake, complaint form, case registry, benefit program',
+    '24 pending formal decisions',
+    'does not link to the held Cordova 2028 initiative',
+    'candidate-supplied PDF remains unchanged',
+  ]) {
+    const hay = page + readFileSync(join(root, 'docs/investigations/federal-institutional-integrity-independent-voice/README.md'), 'utf8');
+    assert.ok(hay.includes(phrase), phrase);
+  }
+  assert.equal(RELEASED_FALSE(), true);
+  function RELEASED_FALSE() {
+    return /export const RELEASED = false;/.test(page);
+  }
+});
