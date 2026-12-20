@@ -40,6 +40,14 @@ For this United for Accountability repository, the reconciliation remains resear
 
 Status remains **HOLD**. While `RELEASED = false`, `getStaticProps` returns `{ notFound: true }`, so direct requests receive the 404 page rather than only a noindex page; the route remains excluded from `/cases` and Vercel deployments remain disabled for this branch. Releasing requires an explicit recorded decision, setting `RELEASED = true`, removing/updating hold controls as applicable and a fresh build. Targeted tests are rerun on this branch; full build and independent/legal review remain outstanding unless separately recorded.
 
+## December 20, 2026 — expanded fair-consideration reconciliation (research only)
+
+Reconciled with the canonical campaign record after the candidate-approved expanded official statement (headline: “To Those Who Stood Up for the Public: We Will Work to Make This Right”; expanded Markdown sha256 `98782830…`, latest candidate-signed expanded PDF sha256 `845b8336…`). The program page adds a research-only summary of expanded fair-consideration coverage: federal civilian (including temporary/seasonal/part-time/probationary/noncareer/intern/fellow), military/veterans/Reservists/National Guard, intelligence/oversight/sensitive functions, contractors/subcontractors/consultants, researchers/healthcare/nonprofits/grants/partner institutions, state/local/tribal/territorial personnel with a federal nexus, members of the public/nonemployees, pre-complaint retaliation/pressured silence/refusal of wrongdoing, overlapping roles, retired/disabled/declined-return/deceased persons, and families/eligible surviving dependents.
+
+This reconciliation is research and education only, not campaign advocacy, a cause of action, legal claim, automatic eligibility, entitlement, compensation, survivor benefit, intake, case registry, benefit program or operational authorization. Existing legal rights and remedies are category-specific; federalism, tribal sovereignty, privacy, classification, counsel review, legislation and appropriations limit what may lawfully be done. No reviewer has endorsed anything; no intake or outreach exists. Both the campaign and UFA remain HOLD.
+
+Repository confidentiality note: this United for Accountability repository is public, so HOLD and 404 route gating do not make source files or PR contents confidential. Do not place signed candidate PDFs, personal records, protected information or campaign review materials here; keep those in the approved nonpublic campaign workspace until separately authorized for release.
+
 ## What it does not do
 
 - It does not file or prepare litigation, recruit claimants, take public submissions or raise funds.

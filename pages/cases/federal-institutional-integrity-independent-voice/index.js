@@ -9,7 +9,7 @@ export const RELEASED = false;
 const title = 'Federal Institutional Integrity and Independent Voice';
 const url = 'https://www.unitedforaccountability.org/cases/federal-institutional-integrity-independent-voice';
 const description =
-  'A proposed permanent institutional accountability program: research and public education on whether credible evidence of harm, including scientific, statistical and economic findings, can reach the federal leaders responsible for acting on it. No lawsuit has been filed and no public intake, case registry or operational program is open.';
+  'A proposed permanent institutional accountability program: research and public education on whether credible evidence of harm, including scientific, statistical and economic findings, can reach the federal leaders responsible for acting on it. No lawsuit has been filed, no public intake, case registry or operational program is open, and nothing here creates a cause of action or entitlement.';
 
 export const protections = [
   ['Freedom from compelled personal praise of elected officials', 'Define compelled personal praise as a prohibited personnel practice, while preserving the duty to carry out and accurately communicate official policy.'],
@@ -100,7 +100,7 @@ export default function FederalInstitutionalIntegrity() {
         </p>
         <h1 className="text-3xl sm:text-4xl font-bold text-blue-900 mt-2 mb-4">{title}</h1>
         <div role="note" className="border-l-4 border-amber-500 bg-amber-50 p-4 mb-8">
-          <p className="font-semibold">Discussion draft. No lawsuit has been filed and no public intake, case registry or operational program is open. Nothing has been decided.</p>
+          <p className="font-semibold">Discussion draft. No lawsuit has been filed, no public intake, case registry or operational program is open, and nothing here creates a cause of action or entitlement. Nothing has been decided.</p>
           <p className="mt-2">
             Every protection below is a proposal. None is law. Independent and legal review have not been completed, and
             no reviewer has endorsed the program. This is not legal advice. Do not send classified information,
@@ -220,6 +220,35 @@ export default function FederalInstitutionalIntegrity() {
           <p className="mt-3">
             The exact proposed wording, legal authority matrix, source limits and decision status are maintained only in
             the canonical campaign research record so the two repositories do not drift.
+          </p>
+        </Section>
+
+        <Section id="expanded-coverage" title="Expanded fair-consideration coverage (research only)">
+          <p>
+            The December 20 reconciliation with the canonical campaign record expands consideration to people who
+            experienced alleged retaliation tied to protecting the public in federal public service or federally
+            supported activities, including where there is no direct employment relationship. This is a research and
+            education summary, not campaign advocacy, a legal conclusion or a determination of eligibility.
+          </p>
+          <ul className="list-disc pl-6 space-y-2 mt-3">
+            <li>Current and former federal civilian employees, including temporary, seasonal, probationary, part-time and other noncareer personnel, interns and fellows.</li>
+            <li>Active-duty military personnel, veterans, reservists and National Guard members, with duty status, jurisdiction and service rules distinguished.</li>
+            <li>Intelligence, national security, inspectors general, independent oversight and other sensitive functions.</li>
+            <li>Contractors, subcontractors, their employees, consultants and other people performing federally supported work.</li>
+            <li>Researchers, scientists, healthcare professionals, grant-funded workers, nonprofits and other partner institutions.</li>
+            <li>State, local, tribal and territorial personnel within a relevant federal nexus, respecting sovereignty, jurisdiction and governmental autonomy.</li>
+            <li>Members of the public or others without a government job who attempted to report or prevent public harm connected to federal activities.</li>
+            <li>People pressured into silence, refusing to participate in wrongdoing or an unlawful order, or facing retaliation before a formal complaint.</li>
+            <li>People who retired, changed careers, became disabled, do not wish to return or died before resolution, and their families and eligible surviving dependents.</li>
+          </ul>
+          <p className="mt-3">
+            Employment classification, formal whistleblower designation, contractual relationship, funding source,
+            political affiliation and rank do not by themselves disqualify a person from consideration. Broad
+            consideration does not create a cause of action, legal claim, automatic eligibility, entitlement,
+            compensation, survivor benefit or operational program. Existing laws and remedies differ by category,
+            and many gaps require legislation, appropriations, counsel review and respect for federalism and tribal
+            sovereignty. Ordinary disagreement, lawful discipline, contract nonrenewal, clearance decisions or other
+            adverse events do not establish retaliation by themselves.
           </p>
         </Section>
 

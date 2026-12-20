@@ -87,3 +87,26 @@ test('held route returns notFound from getStaticProps until release', () => {
   const doc = readFileSync(join(root, 'docs/investigations/federal-institutional-integrity-independent-voice/README.md'), 'utf8');
   assert.match(doc, /getStaticProps` returns `\{ notFound: true \}`/);
 });
+
+
+test('expanded reconciliation remains research-only and creates no cause of action or entitlement', () => {
+  const doc = readFileSync(join(root, 'docs/investigations/federal-institutional-integrity-independent-voice/README.md'), 'utf8');
+  const hay = (page + '\n' + doc).toLowerCase();
+  for (const phrase of [
+    'expanded fair-consideration coverage',
+    'does not create a cause of action',
+    'automatic eligibility',
+    'survivor benefit',
+    'state, local, tribal and territorial',
+    'members of the public',
+    'facing retaliation before a formal complaint',
+    'families and eligible surviving dependents',
+    'no public intake is open',
+  ]) {
+    assert.ok(hay.includes(phrase), phrase);
+  }
+  assert.match(doc, /repository is public/);
+  assert.match(doc, /Do not place signed candidate PDFs/);
+  assert.match(doc, /cause of action/);
+  assert.match(page, /export const RELEASED = false;/);
+});
